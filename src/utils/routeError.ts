@@ -12,6 +12,20 @@ const VALID_SECTIONS = new Set([
   'main',
 ]);
 
+export function resolveProjectSlugFromPath(pathname: string): string | null {
+  const cleanPath = pathname.replace(/\/+$/, '') || '/';
+  const match = cleanPath.match(/^\/projects\/([^/]+)$/);
+  if (!match) return null;
+  const slug = decodeURIComponent(match[1]).toLowerCase();
+  const project = projects.find((item) => item.slug.toLowerCase() === slug);
+  return project ? project.id : null;
+}
+
+export function getProjectPathById(id: string): string {
+  const project = projects.find((item) => item.id === id) || projects[0];
+  return project.caseStudy;
+}
+
 export function resolveRouteError(pathname: string, hash: string): ErrorCode | null {
   const cleanPath = pathname.replace(/\/+$/, '') || '/';
   const cleanHash = hash.trim();
@@ -23,17 +37,24 @@ export function resolveRouteError(pathname: string, hash: string): ErrorCode | n
   if (hashBase === '500' || hashBase === 'error') return '500';
   if (hashBase === '503' || hashBase === 'offline' || hashBase === 'unavailable') return '503';
 
-  // Explicit error paths (/404, /403, /500, /503) when no valid section hash overrides
+  // Clean project case study routes (/projects/<slug>)
+  if (resolveProjectSlugFromPath(cleanPath)) {
+    if (!cleanHash || hashBase === 'main' || hashBase.startsWith('case-study')) {
+      return null;
+    }
+    return VALID_SECTIONS.has(hashBase) ? null : '404';
+  }
+
+  // Explicit error paths (/404, /403, /500, /503) and unknown paths when no valid section hash overrides
   if (!cleanHash) {
     if (cleanPath === '/403' || cleanPath === '/restricted') return '403';
     if (cleanPath === '/500') return '500';
     if (cleanPath === '/503' || cleanPath === '/offline') return '503';
     if (cleanPath !== '/' && cleanPath !== '/index.html') return '404';
+    return null;
   }
 
-  if (!cleanHash) return null;
-
-  // Validate #case-study and #case-study?p=<id>
+  // Legacy #case-study and #case-study?p=<id> support
   if (hashBase === 'case-study' || hashBase.startsWith('case-study-')) {
     const pidMatch = cleanHash.match(/[?&]p=([^&]+)/);
     if (pidMatch) {

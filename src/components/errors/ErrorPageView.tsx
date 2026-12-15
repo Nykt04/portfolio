@@ -49,14 +49,16 @@ export function ErrorPageView({
       ? `${window.location.pathname}${window.location.hash}`
       : `/${info.code}`);
 
-  const handleNavigate = (targetHash: string) => {
+  const handleNavigate = (target: string) => {
     if (typeof window !== 'undefined') {
-      const normalized = getNormalizedPathnameForLink(window.location.pathname, window.location.hash);
-      if (normalized) {
-        window.history.replaceState(null, '', normalized);
+      if (target.startsWith('#')) {
+        const normalized = getNormalizedPathnameForLink(window.location.pathname, window.location.hash);
+        if (normalized) {
+          window.history.replaceState(null, '', normalized);
+        }
       }
-      // Clear ErrorBoundary crashes immediately; for route errors let hashchange drive state unless hash is unchanged
-      if (errorMessage || window.location.hash === targetHash) {
+      // Clear ErrorBoundary crashes immediately; for route errors let route listeners drive state unless unchanged
+      if (errorMessage || window.location.hash === target || window.location.pathname === target) {
         onReset?.();
       }
       return;
@@ -162,8 +164,8 @@ export function ErrorPageView({
 
           {info.code === '403' ? (
             <a
-              href="#case-study?p=project-3"
-              onClick={() => handleNavigate('#case-study?p=project-3')}
+              href="/projects/check8"
+              onClick={() => handleNavigate('/projects/check8')}
               className="bryl-btn-secondary w-full sm:w-auto"
             >
               <BookOpen size={14} aria-hidden="true" />

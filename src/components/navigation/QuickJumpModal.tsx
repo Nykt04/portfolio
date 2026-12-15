@@ -40,7 +40,7 @@ export function QuickJumpModal({
         aria-modal="true"
         aria-label="Quick navigation and search"
       >
-        <div className="flex items-center gap-2.5 border-b border-[rgb(var(--g200))] pb-3">
+        <div className="flex items-center gap-2.5 rounded-xs border-b border-[rgb(var(--g200))] pb-3 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[rgb(var(--accent))]">
           <Search size={15} className="text-[rgb(var(--accent))]" aria-hidden="true" />
           <input
             ref={inputRef}

@@ -158,7 +158,7 @@ export function CertificationModal({ cert, onClose }: CertificationModalProps) {
           dialogLabel={`Enlarged ${cert.title} certificate`}
           closeLabel="Close enlarged certificate"
           backdropClassName="bg-black/85"
-          imgMaxHeightClass="max-h-[80vh]"
+          imgMaxHeightClass="max-h-[80svh]"
           onClose={closeEnlarged}
         />
       )}

@@ -19,9 +19,9 @@ export function ProjectCard({ project }: { project: PortfolioProject }) {
           </span>
         </div>
 
-        <h4 className="mt-5 font-display-ui text-xl font-bold tracking-tight text-[rgb(var(--ink))]">
+        <h3 className="mt-5 font-display-ui text-xl font-bold tracking-tight text-[rgb(var(--ink))]">
           {project.name}
-        </h4>
+        </h3>
 
         <p className="mt-2.5 text-[14px] leading-relaxed text-[rgb(var(--g600))]">
           {project.description}

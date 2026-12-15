@@ -26,9 +26,9 @@ export const portfolio = {
   skills: ['Python', 'TypeScript', 'JavaScript', 'C'],
   // Put your portrait images in public/images/ (Light wears sunglasses, Dark without).
   portrait: {
-    src: '/images/portrait-dark.jpg',
-    lightSrc: '/images/portrait-light.jpg',
-    darkSrc: '/images/portrait-dark.jpg',
+    src: '/images/portrait-dark.webp',
+    lightSrc: '/images/portrait-light.webp',
+    darkSrc: '/images/portrait-dark.webp',
     alt: 'Portrait of Gian Karlo C. Reguindin',
   },
   tools: [
@@ -63,7 +63,7 @@ export const portfolio = {
   ],
   contact: {
     email: 'reguindin.giankarlo@gmail.com',
-    // Leave blank to use FormSubmit's default /ajax/<email> endpoint, or paste your activated hashed URL.
+    // Defaults to /api/contact (Vercel serverless function + Resend). Override only if using another endpoint.
     formEndpoint: '',
     github: 'https://github.com/Nykt04',
     linkedin: 'https://www.linkedin.com/in/gian-karlo-reguindin-762712349/',
@@ -77,7 +77,7 @@ export const portfolio = {
       date: 'November 23, 2025 · Valid until Nov 22, 2030',
       credentialId: 'Cert No: 25037103008717 · ULI: ULI-RGC-06-124-03071-001',
       credentialUrl: 'https://www.tesda.gov.ph/',
-      image: '/certificates/tesda-nc3-visual-graphic-design.jpg',
+      image: '/certificates/tesda-nc3-visual-graphic-design.webp',
       skills: ['UI Design', 'UX Design', 'Visual Graphics', 'Logo & Branding', 'Print Media'],
       description:
         'Philippine TVET National Certificate III covering UI/UX design, logo branding, and print media layout.',
@@ -89,7 +89,7 @@ export const portfolio = {
       date: 'April 23, 2026',
       credentialId: '92939b1c-5da2-4844-8fcd-7d7f76474cc7',
       credentialUrl: 'https://www.netacad.com/',
-      image: '/certificates/python-essentials-2.png',
+      image: '/certificates/python-essentials-2.webp',
       skills: ['Python', 'OOP', 'Modules & Packages', 'Exception Handling'],
       description:
         'DICT-ITU course covering Python OOP, modules, generators, file handling, and custom exceptions.',
@@ -101,7 +101,7 @@ export const portfolio = {
       date: 'April 09, 2026',
       credentialId: '2c63efc5-1369-442c-bd42-908efc9cdcc9',
       credentialUrl: 'https://www.netacad.com/',
-      image: '/certificates/python-essentials-1.png',
+      image: '/certificates/python-essentials-1.webp',
       skills: ['Python', 'Data Types', 'Control Flow', 'Functions'],
       description:
         'DICT-ITU course covering Python data types, control flow, collections, functions, and problem solving.',
@@ -113,7 +113,7 @@ export const portfolio = {
       date: 'October 29, 2026',
       credentialId: '1639037710GR',
       credentialUrl: 'https://training.fortinet.com/admin/tool/certificate/index.php',
-      image: '/certificates/fortinet-nse1.png',
+      image: '/certificates/fortinet-nse1.webp',
       skills: ['Cybersecurity', 'Network Security', 'Threat Landscape', 'InfoSec'],
       description:
         'Fortinet certification covering cyber threats, social engineering defense, and cloud security basics.',
@@ -125,7 +125,7 @@ export const portfolio = {
       date: 'March 11, 2026',
       credentialId: 'DICT-ITU-CSS-2026',
       credentialUrl: 'https://www.netacad.com/',
-      image: '/certificates/css-essentials.png',
+      image: '/certificates/css-essentials.webp',
       skills: ['CSS3', 'Responsive Design', 'Flexbox & Grid', 'UI Styling'],
       description: 'DICT-ITU course on responsive layouts with Flexbox, CSS Grid, and media queries.',
     },
@@ -136,7 +136,7 @@ export const portfolio = {
       date: 'March 07, 2026',
       credentialId: 'DICT-ITU-HTML-2026',
       credentialUrl: 'https://www.netacad.com/',
-      image: '/certificates/html-essentials.png',
+      image: '/certificates/html-essentials.webp',
       skills: ['HTML5', 'Semantic HTML', 'Web Accessibility', 'DOM Structure'],
       description: 'DICT-ITU course on semantic HTML5 landmarks, accessible forms, and WCAG basics.',
     },

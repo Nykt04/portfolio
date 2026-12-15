@@ -123,11 +123,12 @@ export function HeroSection() {
           >
             <div className="flex min-w-0 items-center gap-3">
               <img
-                src={projects[0].screenshot}
+                src="/images/check8-thumb.webp"
                 alt={projects[0].screenshotAlt}
                 width={160}
-                height={100}
+                height={110}
                 loading="lazy"
+                decoding="async"
                 className="h-11 w-16 shrink-0 border border-[rgb(var(--g200))] object-cover object-top"
               />
               <div className="min-w-0">

@@ -20,8 +20,8 @@ export function Header({
     <header className="sticky top-0 z-50 border-b border-[rgb(var(--g200))] bg-[rgb(var(--bg)/0.85)] backdrop-blur-md lg:mr-64">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-5 py-4 sm:px-8 lg:px-10">
         <a
-          href="#home"
-          className="group flex shrink-0 items-baseline gap-2 whitespace-nowrap text-[rgb(var(--ink))] focus:outline-none"
+          href="/#home"
+          className="group flex shrink-0 items-baseline gap-2 whitespace-nowrap text-[rgb(var(--ink))]"
         >
           <span className="font-mono text-[14px] font-bold tracking-tight text-[rgb(var(--accent))]">
             gk.

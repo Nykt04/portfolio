@@ -86,6 +86,7 @@ export interface CaseStudyDetail {
 
 export interface PortfolioProject {
   id: string;
+  slug: string;
   name: string;
   description: string;
   category: string;
@@ -93,6 +94,8 @@ export interface PortfolioProject {
   technologies: string[];
   screenshot: string;
   screenshotAlt: string;
+  screenshotWidth?: number;
+  screenshotHeight?: number;
   repository: string;
   liveDemo: string;
   accessNotice?: string;

@@ -6,6 +6,8 @@ interface ZoomableImageProps extends LightboxImage {
   onZoom: (image: LightboxImage, trigger: HTMLElement) => void;
   onError?: () => void;
   ariaLabel?: string;
+  width?: number;
+  height?: number;
 }
 
 export function ZoomableImage({
@@ -16,6 +18,8 @@ export function ZoomableImage({
   onZoom,
   onError,
   ariaLabel,
+  width,
+  height,
 }: ZoomableImageProps) {
   return (
     <button
@@ -24,7 +28,16 @@ export function ZoomableImage({
       aria-label={ariaLabel || `Enlarge ${title}`}
       className="group relative block w-full cursor-zoom-in overflow-hidden text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(var(--accent))]"
     >
-      <img src={src} alt={alt} loading="lazy" onError={onError} className={imgClassName} />
+      <img
+        src={src}
+        alt={alt}
+        width={width}
+        height={height}
+        loading="lazy"
+        decoding="async"
+        onError={onError}
+        className={imgClassName}
+      />
       <span
         aria-hidden="true"
         className="pointer-events-none absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 border border-[rgb(var(--g200))] bg-[rgb(var(--bg)/0.92)] px-2 py-1 font-mono text-[10.5px] text-[rgb(var(--ink))] shadow-sm backdrop-blur-xs transition-colors group-hover:border-[rgb(var(--accent))] group-hover:text-[rgb(var(--accent))]"

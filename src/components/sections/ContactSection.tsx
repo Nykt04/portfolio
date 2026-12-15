@@ -57,6 +57,8 @@ export function ContactSection() {
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    if (status === 'sending') return;
+
     // Silently drop bot submissions caught by the hidden honeypot input.
     if (honey) return;
 
@@ -66,19 +68,20 @@ export function ContactSection() {
 
     if (!cleanName || !EMAIL_PATTERN.test(cleanEmail) || !cleanMessage) {
       setStatus('error');
-      setErrorText('Please enter your name, a valid email, and a message.');
+      setErrorText('Please enter your name, a valid email address, and a message.');
       if (!cleanName) nameRef.current?.focus();
       else if (!EMAIL_PATTERN.test(cleanEmail)) emailRef.current?.focus();
       else messageRef.current?.focus();
       return;
     }
 
-    const endpoint =
-      p.contact.formEndpoint ||
-      `https://formsubmit.co/ajax/${encodeURIComponent(p.contact.email)}`;
+    const endpoint = p.contact.formEndpoint || '/api/contact';
 
     setStatus('sending');
     setErrorText('');
+
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 12_000);
 
     try {
       const res = await fetch(endpoint, {
@@ -90,35 +93,35 @@ export function ContactSection() {
         body: JSON.stringify({
           name: cleanName,
           email: cleanEmail,
-          _replyto: cleanEmail,
-          _subject: `Portfolio message from ${cleanName}`,
-          _template: 'table',
           message: cleanMessage,
           _honey: honey,
         }),
+        signal: controller.signal,
       });
 
       const data = (await res.json().catch(() => ({}))) as {
+        ok?: boolean;
         success?: boolean | string;
-        message?: string;
+        error?: string;
       };
 
-      if (res.ok && (data.success === true || data.success === 'true')) {
+      if (res.ok && (data.ok === true || data.success === true || data.success === 'true')) {
         setStatus('sent');
         setName('');
         setSenderEmail('');
         setMessage('');
+      } else if ((res.status === 400 || res.status === 429) && typeof data.error === 'string' && data.error) {
+        setStatus('error');
+        setErrorText(data.error);
       } else {
         setStatus('error');
-        setErrorText(
-          typeof data.message === 'string' && data.message
-            ? data.message
-            : 'Could not send right now.',
-        );
+        setErrorText("Couldn't send your message right now. Please try again or use your email app below.");
       }
     } catch {
       setStatus('error');
-      setErrorText('Could not reach the mail service right now.');
+      setErrorText("Couldn't reach the contact service. Please try again or use your email app below.");
+    } finally {
+      window.clearTimeout(timeoutId);
     }
   };
 
@@ -185,6 +188,7 @@ export function ContactSection() {
                       name="name"
                       type="text"
                       autoComplete="name"
+                      maxLength={120}
                       required
                       value={name}
                       onChange={(e) => {
@@ -206,6 +210,7 @@ export function ContactSection() {
                       name="email"
                       type="email"
                       autoComplete="email"
+                      maxLength={254}
                       required
                       value={senderEmail}
                       onChange={(e) => {
@@ -227,6 +232,7 @@ export function ContactSection() {
                     id="contact-message"
                     name="message"
                     rows={3}
+                    maxLength={4000}
                     required
                     value={message}
                     onChange={(e) => {
@@ -271,7 +277,7 @@ export function ContactSection() {
                         />
                         <span>{errorText}</span>
                       </div>
-                      {(senderEmail.trim() || message.trim()) && mailtoFallbackHref && (
+                      {mailtoFallbackHref && (
                         <a
                           href={mailtoFallbackHref}
                           className="inline-flex w-fit items-center font-mono text-[11.5px] font-medium text-[rgb(var(--accent))] hover:underline"

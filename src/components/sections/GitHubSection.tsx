@@ -54,7 +54,7 @@ export function GitHubSection() {
         </div>
 
         <div className="flex flex-col lg:col-span-8 lg:items-end">
-          <div className="w-full max-w-[640px] border-y border-[rgb(var(--g200))] py-6">
+          <div className="w-full max-w-[640px] border-t border-[rgb(var(--g200))] pt-6 lg:border-y lg:py-6">
             <div className="mb-3.5 flex items-center justify-between gap-2">
               <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[rgb(var(--g500))]">
                 Contributions // @{username}
@@ -65,12 +65,12 @@ export function GitHubSection() {
               href={githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group block overflow-x-auto"
+              className="group block"
               aria-label={`View @${username}'s ${total.toLocaleString()} GitHub contributions in the last year`}
             >
               <svg
                 viewBox="0 0 689 91"
-                className="h-auto w-full min-w-[420px]"
+                className="h-auto w-full"
                 preserveAspectRatio="xMidYMid meet"
                 role="img"
                 aria-label="Halftone GitHub contribution matrix"

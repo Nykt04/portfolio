@@ -14,16 +14,6 @@ export function Footer() {
         </div>
         <div className="flex items-center gap-4">
           <a
-            href="#404"
-            className="text-[rgb(var(--g400))] hover:text-[rgb(var(--accent))]"
-            aria-label="Preview custom HTTP error pages (404, 403, 500, 503)"
-          >
-            status &amp; error pages
-          </a>
-          <span className="text-[rgb(var(--g300))]" aria-hidden="true">
-            ·
-          </span>
-          <a
             href="#home"
             className="inline-flex items-center gap-1 text-[rgb(var(--g500))] hover:text-[rgb(var(--accent))]"
           >

@@ -42,7 +42,7 @@ export function CaseStudyStartingDesign({
               rel="noopener noreferrer"
               className="bryl-btn-secondary shrink-0"
             >
-              <span>Open Figma Lo-Fi Prototype</span>
+              <span>Figma Prototype</span>
               <ExternalLink size={14} aria-hidden="true" />
             </a>
           )}

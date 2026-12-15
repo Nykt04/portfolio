@@ -17,7 +17,9 @@ export function Portrait({ className = '' }: { className?: string }) {
   const { isDark } = useTheme();
   const [failed, setFailed] = useState(false);
   const [glReady, setGlReady] = useState(false);
+  const [morphArmed, setMorphArmed] = useState(false);
 
+  const initialDarkRef = useRef(isDark);
   const frameRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const progressRef = useRef<number>(isDark ? 0 : 1);
@@ -28,10 +30,29 @@ export function Portrait({ className = '' }: { className?: string }) {
   const darkSrc = withVersion(p.portrait.darkSrc);
   const lightSrc = withVersion(p.portrait.lightSrc);
 
+  // Defer WebGL setup & alternate portrait preload until idle or first theme change so LCP stays clean
+  useEffect(() => {
+    if (morphArmed) return;
+    if (isDark !== initialDarkRef.current) {
+      setMorphArmed(true);
+      return;
+    }
+    const win = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (win.requestIdleCallback) {
+      const id = win.requestIdleCallback(() => setMorphArmed(true), { timeout: 1500 });
+      return () => win.cancelIdleCallback?.(id);
+    }
+    const timer = window.setTimeout(() => setMorphArmed(true), 1500);
+    return () => window.clearTimeout(timer);
+  }, [isDark, morphArmed]);
+
   useEffect(() => {
     const canvas = canvasRef.current;
     const frame = frameRef.current;
-    if (!canvas || !frame || failed) return;
+    if (!morphArmed || !canvas || !frame || failed) return;
 
     const gl = canvas.getContext('webgl', {
       alpha: false,
@@ -156,7 +177,7 @@ export function Portrait({ className = '' }: { className?: string }) {
       gl.deleteBuffer(buf);
       gl.deleteProgram(program);
     };
-  }, [darkSrc, lightSrc, failed]);
+  }, [morphArmed, darkSrc, lightSrc, failed]);
 
   useEffect(() => {
     const nextTarget = isDark ? 0 : 1;
@@ -218,6 +239,7 @@ export function Portrait({ className = '' }: { className?: string }) {
               width={1280}
               height={720}
               loading="eager"
+              fetchPriority="high"
               decoding="async"
               onError={() => setFailed(true)}
               className="absolute inset-0 block h-full w-full object-cover object-top"

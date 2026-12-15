@@ -83,7 +83,7 @@ export function CaseStudyForward({
           )}
           {nextProject && nextProject.id !== currentProject.id && (
             <a href={nextProject.caseStudy} className="bryl-btn-secondary">
-              <span>Next Case Study: {nextProject.name}</span>
+              <span>Next: {nextProject.name}</span>
               <ArrowRight size={14} aria-hidden="true" />
             </a>
           )}

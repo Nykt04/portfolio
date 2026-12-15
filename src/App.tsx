@@ -20,11 +20,15 @@ import { useActiveSection } from './hooks/useActiveSection';
 import { useHashRoute } from './hooks/useHashRoute';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { trapTabKey } from './utils/focusTrap';
+import { resolveProjectSlugFromPath } from './utils/routeError';
 
 export default function App() {
   const [navDrawerOpen, setNavDrawerOpen] = useState(false);
   const [caseMenuOpen, setCaseMenuOpen] = useState(() =>
-    typeof window !== 'undefined' ? window.location.hash.startsWith('#case-study') : false,
+    typeof window !== 'undefined'
+      ? Boolean(resolveProjectSlugFromPath(window.location.pathname)) ||
+        window.location.hash.startsWith('#case-study')
+      : false,
   );
   const [quickJumpOpen, setQuickJumpOpen] = useState(false);
   const [quickQuery, setQuickQuery] = useState('');
@@ -123,6 +127,7 @@ export default function App() {
   const sideNavProps = {
     activeSection,
     isCaseStudy,
+    hasRouteError: Boolean(routeError),
     caseStudyId,
     caseMenuOpen,
     onToggleCaseMenu: () => setCaseMenuOpen((open) => !open),

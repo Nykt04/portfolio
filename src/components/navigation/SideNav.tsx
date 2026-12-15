@@ -8,6 +8,7 @@ interface SideNavProps {
   isDrawer: boolean;
   activeSection: string;
   isCaseStudy: boolean;
+  hasRouteError?: boolean;
   caseStudyId: string;
   caseMenuOpen: boolean;
   onToggleCaseMenu: () => void;
@@ -21,6 +22,7 @@ export function SideNav({
   isDrawer,
   activeSection,
   isCaseStudy,
+  hasRouteError = false,
   caseStudyId,
   caseMenuOpen,
   onToggleCaseMenu,
@@ -66,8 +68,8 @@ export function SideNav({
           {navItems.map((item) => {
             const Icon = item.Icon;
             const isCurrent = item.isCaseLink
-              ? isCaseStudy
-              : !isCaseStudy && activeSection === item.id;
+              ? isCaseStudy && !hasRouteError
+              : !isCaseStudy && !hasRouteError && activeSection === item.id;
             if (item.isCaseLink) {
               return (
                 <div key={item.id} className="flex flex-col">

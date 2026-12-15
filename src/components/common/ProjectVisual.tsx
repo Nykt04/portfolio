@@ -1,7 +1,10 @@
 import { Terminal } from 'lucide-react';
 import { portfolio, type PortfolioProject } from '../../data/portfolio';
 
-type VisualProject = Pick<PortfolioProject, 'name' | 'screenshot' | 'screenshotAlt'>;
+type VisualProject = Pick<
+  PortfolioProject,
+  'name' | 'screenshot' | 'screenshotAlt' | 'screenshotWidth' | 'screenshotHeight'
+>;
 
 export function ProjectVisual({
   compact = false,
@@ -23,9 +26,10 @@ export function ProjectVisual({
           className={`block w-full object-cover object-top ${compact ? 'h-full' : 'h-auto'}`}
           src={project.screenshot}
           alt={project.screenshotAlt || `${project.name} interface screenshot`}
-          width={1280}
-          height={800}
+          width={project.screenshotWidth ?? 1024}
+          height={project.screenshotHeight ?? 640}
           loading="lazy"
+          decoding="async"
         />
       </div>
     );

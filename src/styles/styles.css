@@ -332,6 +332,7 @@ html.dark .blueprint-backdrop {
   gap: 0.45rem;
   min-height: 44px;
   padding: 0.5rem 1.05rem;
+  white-space: nowrap;
   border-radius: var(--radius-sm);
   background: rgb(var(--accent));
   color: rgb(var(--accent-fg));
@@ -352,6 +353,7 @@ html.dark .blueprint-backdrop {
   gap: 0.45rem;
   min-height: 44px;
   padding: 0.5rem 1.05rem;
+  white-space: nowrap;
   border-radius: var(--radius-sm);
   background: rgb(var(--surface));
   color: rgb(var(--ink));
@@ -431,7 +433,7 @@ html.dark .blueprint-backdrop {
   position: relative;
   width: 100%;
   max-width: 34rem;
-  max-height: 88vh;
+  max-height: 88svh;
   overflow-y: auto;
   border-radius: 0;
   border: 1px solid rgb(var(--g200));

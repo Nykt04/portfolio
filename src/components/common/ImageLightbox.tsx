@@ -24,7 +24,7 @@ export function ImageLightbox({
   closeLabel = 'Close enlarged image',
   dialogLabel,
   backdropClassName = 'bg-black/80',
-  imgMaxHeightClass = 'max-h-[78vh]',
+  imgMaxHeightClass = 'max-h-[78svh]',
 }: ImageLightboxProps) {
   const panelRef = useRef<HTMLDivElement>(null);
   const closeBtnRef = useRef<HTMLButtonElement>(null);
@@ -61,7 +61,7 @@ export function ImageLightbox({
       <div
         ref={panelRef}
         onClick={(e) => e.stopPropagation()}
-        className="relative max-h-[92vh] w-full max-w-5xl overflow-auto border border-[rgb(var(--g200))] bg-[rgb(var(--bg))] p-3 shadow-2xl sm:p-4"
+        className="relative max-h-[92svh] w-full max-w-5xl overflow-auto border border-[rgb(var(--g200))] bg-[rgb(var(--bg))] p-3 shadow-2xl sm:p-4"
       >
         <div className="mb-3 flex items-center justify-between gap-3 border-b border-[rgb(var(--g200))] pb-2.5">
           <p className="font-mono text-xs font-medium text-[rgb(var(--ink))]">{title}</p>
