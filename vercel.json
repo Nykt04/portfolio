@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!assets/|images/|certificates/|favicon\\.svg|404\\.html).*)",
+      "source": "/((?!assets/|images/|certificates/|favicon\\.svg|404\\.html|google30391b88666746d4\\.html).*)",
       "destination": "/index.html"
     }
   ]
