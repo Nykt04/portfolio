@@ -1,13 +1,21 @@
-import { ArrowRight, ExternalLink, Github } from 'lucide-react';
+import { useState } from 'react';
+import { ArrowRight, ChevronDown, ExternalLink, Github } from 'lucide-react';
 import { projects } from '../../data/portfolio';
 import { AccessNoticeLink } from '../common/AccessNoticeLink';
 import { ProjectVisual } from '../common/ProjectVisual';
 import { SectionHeader } from '../common/SectionHeader';
 import { ProjectCard } from './ProjectCard';
 
+const INITIAL_SECONDARY_COUNT = 2;
+
 export default function ProjectsSection() {
+  const [showAll, setShowAll] = useState(false);
   const featured = projects.find((item) => item.featured) || projects[0];
   const secondaryProjects = projects.filter((item) => !item.featured && !item.name.startsWith('['));
+  const visibleSecondary = showAll
+    ? secondaryProjects
+    : secondaryProjects.slice(0, INITIAL_SECONDARY_COUNT);
+  const hiddenCount = Math.max(0, secondaryProjects.length - INITIAL_SECONDARY_COUNT);
 
   return (
     <section
@@ -103,11 +111,30 @@ export default function ProjectsSection() {
       </article>
 
       {/* Secondary Projects Grid */}
-      <div className="grid grid-cols-1 gap-x-12 gap-y-12 md:grid-cols-2">
-        {secondaryProjects.map((item) => (
+      <div id="secondary-projects-grid" className="grid grid-cols-1 gap-x-12 gap-y-12 md:grid-cols-2">
+        {visibleSecondary.map((item) => (
           <ProjectCard key={item.id} project={item} />
         ))}
       </div>
+
+      {hiddenCount > 0 && (
+        <div className="mt-10 flex justify-center border-t border-[rgb(var(--g200))] pt-8">
+          <button
+            type="button"
+            aria-expanded={showAll}
+            aria-controls="secondary-projects-grid"
+            onClick={() => setShowAll((prev) => !prev)}
+            className="bryl-btn-secondary"
+          >
+            <span>{showAll ? 'Show Fewer Projects' : `See All Projects (+${hiddenCount})`}</span>
+            <ChevronDown
+              size={14}
+              aria-hidden="true"
+              className={`transition-transform ${showAll ? 'rotate-180' : ''}`}
+            />
+          </button>
+        </div>
+      )}
     </section>
   );
 }

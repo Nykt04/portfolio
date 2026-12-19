@@ -218,6 +218,376 @@ export const projects: PortfolioProject[] = [
     },
   },
   {
+    id: 'project-4',
+    slug: 'devtools',
+    name: 'DevTools',
+    description:
+      'Offline browser hub for local file conversion, PDF tools, and UI color checks.',
+    category: 'Web Utility PWA',
+    role: 'Solo Dev · UI/UX · QA',
+    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vitest', 'Vercel'],
+    screenshot: '/images/devtools.webp',
+    screenshotAlt: 'DevTools browser-local file conversion, compression, and design utility hub homepage',
+    screenshotWidth: 1024,
+    screenshotHeight: 640,
+    repository: 'https://github.com/Nykt04/devtools',
+    liveDemo: 'https://devtools-indol.vercel.app/',
+    caseStudy: '/projects/devtools',
+    featured: false,
+    roles: [
+      {
+        title: 'Requirements Analysis',
+        description: 'Scoped 21 local file tools and 5 color tools with no file uploads.',
+      },
+      {
+        title: 'Lead Developer',
+        description: 'Built Next.js tools, lazy WASM/Canvas engines, QPDF unlock API, and offline PWA.',
+      },
+      {
+        title: 'UI/UX Design',
+        description: 'Designed the universal dropzone, Ctrl+K search, pinned sidebar, and 4 AA themes.',
+      },
+      {
+        title: 'Quality Assurance',
+        description: 'Tested conversion pipelines and memory limits with Vitest and Playwright.',
+      },
+    ],
+    persona: {
+      name: 'Nadia Santos',
+      role: 'Illustrative Target Persona · Student & Designer',
+      demographics: 'Illustrative Profile · Remote Freelancer & Student',
+      age: '22',
+      education: 'BS Information Technology',
+      hometown: 'Olongapo City, Zambales',
+      family: 'Shares laptop across coursework and side projects',
+      occupation: 'Student & Freelance Designer',
+      quote: 'I just want to convert a PDF or shrink images without uploading private files or hitting paywalls.',
+      scenario: 'Converts lecture PDFs, removes backgrounds, and checks UI contrast offline.',
+      goals: [
+        'Convert and compress private files without uploading them.',
+        'Open any tool fast from one dropzone or Ctrl+K.',
+        'Use core file and color tools offline.',
+      ],
+      painPoints: [
+        'Web converters cap daily use, add watermarks, or upload private files.',
+        'Installing separate apps just to merge PDFs or check contrast.',
+        'Ad-heavy tabs for basic file tasks.',
+      ],
+      techHabits: [
+        'Uses Ctrl+K shortcuts and dark mode.',
+        'Works in the browser on laptop and phone.',
+      ],
+    },
+    caseStudyDetail: {
+      overview: {
+        targetUsers: 'Students, developers, and designers needing private file and color tools.',
+        duration: 'December 2026 (v1.0 – v1.6)',
+        problem:
+          'Most web converters upload private files to remote servers, limit daily tasks, or bury tools in ads.',
+        goal: 'Run 21 file tools and 5 color tools locally in the browser, even offline.',
+        teamContext: 'Solo project, from design to v1.6.0 on Vercel.',
+      },
+      understanding: {
+        painPoints: [
+          {
+            title: 'Remote Upload Risk',
+            detail:
+              'Ran image, PDF, Office, OCR, ZIP, and video tools locally with Canvas, WASM, and on-device AI.',
+          },
+          {
+            title: 'Heavy Initial Bundles',
+            detail: 'Lazy-loaded FFmpeg, background removal, and PDF.js only when a tool opens.',
+          },
+          {
+            title: 'Slow Tool Search',
+            detail: 'Added a dropzone that detects file types plus a Ctrl+K command palette.',
+          },
+          {
+            title: 'Offline Breakage',
+            detail: 'Precached tools and self-hosted PDF.js assets with Serwist so they work offline.',
+          },
+        ],
+        problemStatement:
+          'People handling private files need local browser tools because cloud converters upload sensitive docs and fail offline.',
+        journeyMap: [
+          {
+            stage: '1. Drop or Search',
+            action: 'Drops a file or hits Ctrl+K.',
+            feelings: 'Wants the right tool fast.',
+            painPoints: 'Hunting through menus.',
+            opportunities: 'Auto-matched tools.',
+          },
+          {
+            stage: '2. Local Handoff',
+            action: 'Opens the matched tool.',
+            feelings: 'Sure files stay local.',
+            painPoints: 'Re-picking the same file.',
+            opportunities: 'In-memory file handoff.',
+          },
+          {
+            stage: '3. Process Locally',
+            action: 'Watches progress or cancels.',
+            feelings: 'Knows what WASM is doing.',
+            painPoints: 'Frozen tabs or vague errors.',
+            opportunities: 'Progress bars & size caps.',
+          },
+          {
+            stage: '4. Download',
+            action: 'Saves the file or ZIP.',
+            feelings: 'No server upload needed.',
+            painPoints: 'Re-downloading offline models.',
+            opportunities: 'PWA cache & memory cleanup.',
+          },
+        ],
+      },
+      startingDesign: {
+        lofiPrototype: {
+          description:
+            'One typed tool registry drives /tools/<slug> routes, dropzone matching, Ctrl+K search, SEO tags, and sitemap.xml. The color hub follows the same setup under /design/<id>.',
+        },
+        usabilityStudy: {
+          intro: 'UX and QA updates across v1.0–v1.6, checked with 10 Vitest suites and 4 Playwright specs.',
+          round1: [
+            'Grew from 6 starter tools to 21 converters (PDF, Office, OCR, media, and Unlock PDF).',
+            'Added a pinned sidebar and a /design hub with 5 color and contrast tools.',
+            'Self-hosted PDF.js assets so offline caching works without external CDNs.',
+          ],
+          round2: [
+            'Added 4 themes (Default, YouTube, Kathea, Green) with Light, Dark, and System modes.',
+            'Softened dark palettes to meet WCAG AA and fixed theme popover overflow on mobile.',
+            'Added file-size caps, size-increase warnings, and cancel buttons for heavy jobs.',
+          ],
+        },
+      },
+      refiningDesign: {
+        mockupsBeforeAfter: [],
+        mainMockups: [
+          {
+            title: 'Utility Hub & Universal Dropzone',
+            image: '/images/devtools.webp',
+            alt: 'DevTools homepage featuring the Universal Dropzone and 21-tool navigation bar',
+          },
+          {
+            title: 'Universal File Converter',
+            image: '/images/devtools-converter.webp',
+            alt: 'DevTools Universal File Converter supporting PDF, Office, spreadsheets, images, and media locally',
+          },
+          {
+            title: 'Design Toolkit Hub',
+            image: '/images/devtools-design.webp',
+            alt: 'DevTools Design Toolkit hub showing searchable client-side color utilities',
+          },
+          {
+            title: 'WCAG Contrast Checker & Live Preview',
+            image: '/images/devtools-contrast.webp',
+            alt: 'DevTools Contrast Checker with RGB sliders, color locks, and live WCAG typography preview',
+          },
+        ],
+        accessibilityConsiderations: [
+          '4 AA Themes: Every light and dark palette meets WCAG AA contrast.',
+          'Keyboard Navigation: Ctrl+K search, Escape close, and 40px navbar targets.',
+          'Built-In A11y Tools: Live WCAG AA/AAA contrast checker and color blindness simulator.',
+        ],
+      },
+      goingForward: {
+        impact: 'Live at devtools-indol.vercel.app (v1.6.0) with 21 file tools, 5 color tools, and offline caching.',
+        whatILearned: 'One typed registry keeps routes, search, and SEO in sync as tools grow.',
+        nextSteps: [
+          'Add CSS, typography, and SVG tools to the Design hub.',
+          'Test WebGPU to speed up local media and OCR jobs.',
+          'Test mobile memory limits on big videos and PDF batches.',
+        ],
+      },
+    },
+  },
+  {
+    id: 'project-5',
+    slug: 'noseknow',
+    name: 'NoseKnow',
+    description:
+      '16-bit pixel-art perfume guessing game with Daily mode and synthesized Web Audio.',
+    category: 'Browser Pixel Game',
+    role: 'Solo Dev · Game UI · QA',
+    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Vitest', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
+    screenshot: '/images/noseknow.webp',
+    screenshotAlt: 'NoseKnow 16-bit pixel-art perfumery guessing game boutique counter stage and scent board',
+    screenshotWidth: 1024,
+    screenshotHeight: 640,
+    repository: 'https://github.com/Nykt04/NoseKnow',
+    liveDemo: 'https://noseknow.vercel.app/',
+    caseStudy: '/projects/noseknow',
+    featured: false,
+    roles: [
+      {
+        title: 'Requirements Analysis',
+        description: 'Structured 30 perfumes, note pyramids, Classic and Daily modes, and 3 difficulties.',
+      },
+      {
+        title: 'Lead Developer',
+        description: 'Built the Phaser 3 shop stage, procedural pixel art, daily RNG, and Web Audio SFX.',
+      },
+      {
+        title: 'UI/UX Design',
+        description: 'Designed the pixel HUD, scent board, receipt modal, and Dark/Light themes.',
+      },
+      {
+        title: 'Quality Assurance',
+        description: 'Tested distractor filters, answer matching, daily seeding, and scoring in 8 Vitest suites.',
+      },
+    ],
+    persona: {
+      name: 'Camille Cruz',
+      role: 'Illustrative Target Persona · Casual Web Gamer',
+      demographics: 'Illustrative Profile · Fragrance Enthusiast & Daily Puzzle Player',
+      age: '23',
+      education: 'BA Communication',
+      hometown: 'Olongapo City, Zambales',
+      family: 'Plays daily browser puzzles during study breaks',
+      occupation: 'Fragrance Hobbyist & Student',
+      quote: 'I like daily guessing games I can finish in two minutes and share without spoiling the answer.',
+      scenario: 'Plays the Daily puzzle on phone or laptop, checks note clues, and shares her receipt.',
+      goals: [
+        'Play a quick daily perfume puzzle with no sign-up.',
+        'Switch from multiple choice to free typing.',
+        'Share scores without spoiling the answer.',
+      ],
+      painPoints: [
+        'Trivia choices often overlap or require an account for streaks.',
+        'Plain text quizzes feel flat without visual or audio cues.',
+        'Pixel UIs get cramped on phone screens.',
+      ],
+      techHabits: [
+        'Plays daily web games on phone and desktop.',
+        'Uses keyboard shortcuts on desktop and taps on mobile.',
+      ],
+    },
+    caseStudyDetail: {
+      overview: {
+        targetUsers: 'Casual web gamers, daily puzzle players, and fragrance fans.',
+        duration: 'December 2026',
+        problem:
+          'Most web trivia games feel like plain forms with unfair choices and slow sprite downloads.',
+        goal: 'Build a fast-loading 16-bit perfume game with procedural art, Web Audio, and Classic/Daily modes.',
+        teamContext: 'Solo TypeScript game on Vercel with 8 Vitest suites.',
+      },
+      understanding: {
+        painPoints: [
+          {
+            title: 'Confusing Wrong Choices',
+            detail:
+              'Filtered Easy options so no wrong bottle shares 2+ shown notes with the answer.',
+          },
+          {
+            title: 'Slow Sprite Loads',
+            detail:
+              'Drew 16-bit bottles, guests, and particles in code, with optional PNG overrides.',
+          },
+          {
+            title: 'One Difficulty Fits All',
+            detail:
+              'Split play into Easy (4 picks), Med (autocomplete), and Hard (free typing with hangman slots).',
+          },
+          {
+            title: 'Flat Text Quiz Feel',
+            detail:
+              'Paired an animated Phaser shop, clickable note spritzes, Web Audio SFX, and a receipt share card.',
+          },
+        ],
+        problemStatement:
+          'Daily puzzle players want a lively, fast-loading guessing game instead of plain text quizzes with unfair clues.',
+        journeyMap: [
+          {
+            stage: '1. Enter Shop',
+            action: 'Opens game and meets guest.',
+            feelings: 'Likes the pixel look.',
+            painPoints: 'Slow image loading.',
+            opportunities: 'Code-drawn 16-bit art.',
+          },
+          {
+            stage: '2. Check Notes',
+            action: 'Reads Top, Heart, Base clues.',
+            feelings: 'Piecing the scent together.',
+            painPoints: 'Weak or obvious hints.',
+            opportunities: '5 progressive -20 pt hints.',
+          },
+          {
+            stage: '3. Guess',
+            action: 'Picks or types in Easy/Med/Hard.',
+            feelings: 'Plays at their own level.',
+            painPoints: 'Spoiled autocomplete.',
+            opportunities: 'Safe filter & hangman slots.',
+          },
+          {
+            stage: '4. Share Receipt',
+            action: 'Views score and timer.',
+            feelings: 'Wants to keep a streak.',
+            painPoints: 'Spoiling the Daily answer.',
+            opportunities: 'Spoiler-free share & local stats.',
+          },
+        ],
+      },
+      startingDesign: {
+        lofiPrototype: {
+          description:
+            'Full-screen Phaser 3 shop stage paired with a responsive DOM HUD, 6 animated guests, and plain TypeScript modules for daily seeding, scoring, and Web Audio.',
+        },
+        usabilityStudy: {
+          intro:
+            'Game rules and UI checks verified across 8 Vitest suites (choices, matching, daily, hints, scoring, stats, data, and audio).',
+          round1: [
+            'Blocked Easy distractors that share 2+ shown notes with the target perfume.',
+            'Kept Med autocomplete spoiler-free with alias and fuzzy matching for all 30 perfumes.',
+            'Added calendar-day Daily seeding with a localStorage replay lock and midnight countdown.',
+          ],
+          round2: [
+            'Added Dark Velvet and Vintage Parchment themes with instant reload restore.',
+            'Wired keyboard shortcuts ([1-4] picks, [H] hints, [M] mute, [Enter]/[Space], [Esc]).',
+            'Scaled the Phaser canvas with ResizeObserver so pixel art stays sharp on mobile.',
+          ],
+        },
+      },
+      refiningDesign: {
+        mockupsBeforeAfter: [],
+        mainMockups: [
+          {
+            title: 'Boutique Counter & Scent Board (Dark Velvet)',
+            image: '/images/noseknow.webp',
+            alt: 'NoseKnow Dark Velvet theme showing animated guest, top/heart/base scent board, and 4-bottle Easy picks',
+          },
+          {
+            title: 'Vintage Parchment Light Theme',
+            image: '/images/noseknow-light.webp',
+            alt: 'NoseKnow Light Vintage Parchment theme with matching pixel-art counter and high-contrast HUD',
+          },
+          {
+            title: 'Progressive Hint Drawer',
+            image: '/images/noseknow-hints.webp',
+            alt: 'NoseKnow expanded hint bar offering Brand, Decade, Family, 1st Letter, and Extra Note clues',
+          },
+          {
+            title: 'Daily Challenge & Hard Hangman Mode',
+            image: '/images/noseknow-daily.webp',
+            alt: 'NoseKnow Daily mode on Hard difficulty with live hangman letter slots and text input',
+          },
+        ],
+        accessibilityConsiderations: [
+          'Keyboard Controls: 1-4 picks, H hints, M mute, Enter/Space continue, and Escape close.',
+          'Two High-Contrast Themes: Dark Velvet and Vintage Parchment with visible focus rings and audio mute.',
+          'Live Regions & Dialogs: Uses aria-live updates, native <dialog> modals, and responsive scaling.',
+        ],
+      },
+      goingForward: {
+        impact: 'Live at noseknow.vercel.app with 30 perfumes, 6 guests, Classic and Daily modes, and no external sprites.',
+        whatILearned: 'Keeping game rules in plain TypeScript outside Phaser makes edge cases easy to test.',
+        nextSteps: [
+          'Add custom pixel-art PNG bottle overrides in /public/assets/.',
+          'Add more perfumes and scent notes past the first 30.',
+          'Add a reduced-motion toggle for particles and typewriter text.',
+        ],
+      },
+    },
+  },
+  {
     id: 'featured-project',
     slug: 'ace-it',
     name: 'ACE IT',
@@ -627,376 +997,6 @@ export const projects: PortfolioProject[] = [
           'Add a simple CMS for staff notices.',
           'Add a Tagalog / English toggle.',
           'Offer printable enrollment checklists.',
-        ],
-      },
-    },
-  },
-  {
-    id: 'project-4',
-    slug: 'devtools',
-    name: 'DevTools',
-    description:
-      'Offline browser hub for local file conversion, PDF tools, and UI color checks.',
-    category: 'Web Utility PWA',
-    role: 'Solo Dev · UI/UX · QA',
-    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vitest', 'Vercel'],
-    screenshot: '/images/devtools.webp',
-    screenshotAlt: 'DevTools browser-local file conversion, compression, and design utility hub homepage',
-    screenshotWidth: 1024,
-    screenshotHeight: 640,
-    repository: 'https://github.com/Nykt04/devtools',
-    liveDemo: 'https://devtools-indol.vercel.app/',
-    caseStudy: '/projects/devtools',
-    featured: false,
-    roles: [
-      {
-        title: 'Requirements Analysis',
-        description: 'Scoped 21 local file tools and 5 color tools with no file uploads.',
-      },
-      {
-        title: 'Lead Developer',
-        description: 'Built Next.js tools, lazy WASM/Canvas engines, QPDF unlock API, and offline PWA.',
-      },
-      {
-        title: 'UI/UX Design',
-        description: 'Designed the universal dropzone, Ctrl+K search, pinned sidebar, and 4 AA themes.',
-      },
-      {
-        title: 'Quality Assurance',
-        description: 'Tested conversion pipelines and memory limits with Vitest and Playwright.',
-      },
-    ],
-    persona: {
-      name: 'Nadia Santos',
-      role: 'Illustrative Target Persona · Student & Designer',
-      demographics: 'Illustrative Profile · Remote Freelancer & Student',
-      age: '22',
-      education: 'BS Information Technology',
-      hometown: 'Olongapo City, Zambales',
-      family: 'Shares laptop across coursework and side projects',
-      occupation: 'Student & Freelance Designer',
-      quote: 'I just want to convert a PDF or shrink images without uploading private files or hitting paywalls.',
-      scenario: 'Converts lecture PDFs, removes backgrounds, and checks UI contrast offline.',
-      goals: [
-        'Convert and compress private files without uploading them.',
-        'Open any tool fast from one dropzone or Ctrl+K.',
-        'Use core file and color tools offline.',
-      ],
-      painPoints: [
-        'Web converters cap daily use, add watermarks, or upload private files.',
-        'Installing separate apps just to merge PDFs or check contrast.',
-        'Ad-heavy tabs for basic file tasks.',
-      ],
-      techHabits: [
-        'Uses Ctrl+K shortcuts and dark mode.',
-        'Works in the browser on laptop and phone.',
-      ],
-    },
-    caseStudyDetail: {
-      overview: {
-        targetUsers: 'Students, developers, and designers needing private file and color tools.',
-        duration: 'December 2026 (v1.0 – v1.6)',
-        problem:
-          'Most web converters upload private files to remote servers, limit daily tasks, or bury tools in ads.',
-        goal: 'Run 21 file tools and 5 color tools locally in the browser, even offline.',
-        teamContext: 'Solo project, from design to v1.6.0 on Vercel.',
-      },
-      understanding: {
-        painPoints: [
-          {
-            title: 'Remote Upload Risk',
-            detail:
-              'Ran image, PDF, Office, OCR, ZIP, and video tools locally with Canvas, WASM, and on-device AI.',
-          },
-          {
-            title: 'Heavy Initial Bundles',
-            detail: 'Lazy-loaded FFmpeg, background removal, and PDF.js only when a tool opens.',
-          },
-          {
-            title: 'Slow Tool Search',
-            detail: 'Added a dropzone that detects file types plus a Ctrl+K command palette.',
-          },
-          {
-            title: 'Offline Breakage',
-            detail: 'Precached tools and self-hosted PDF.js assets with Serwist so they work offline.',
-          },
-        ],
-        problemStatement:
-          'People handling private files need local browser tools because cloud converters upload sensitive docs and fail offline.',
-        journeyMap: [
-          {
-            stage: '1. Drop or Search',
-            action: 'Drops a file or hits Ctrl+K.',
-            feelings: 'Wants the right tool fast.',
-            painPoints: 'Hunting through menus.',
-            opportunities: 'Auto-matched tools.',
-          },
-          {
-            stage: '2. Local Handoff',
-            action: 'Opens the matched tool.',
-            feelings: 'Sure files stay local.',
-            painPoints: 'Re-picking the same file.',
-            opportunities: 'In-memory file handoff.',
-          },
-          {
-            stage: '3. Process Locally',
-            action: 'Watches progress or cancels.',
-            feelings: 'Knows what WASM is doing.',
-            painPoints: 'Frozen tabs or vague errors.',
-            opportunities: 'Progress bars & size caps.',
-          },
-          {
-            stage: '4. Download',
-            action: 'Saves the file or ZIP.',
-            feelings: 'No server upload needed.',
-            painPoints: 'Re-downloading offline models.',
-            opportunities: 'PWA cache & memory cleanup.',
-          },
-        ],
-      },
-      startingDesign: {
-        lofiPrototype: {
-          description:
-            'One typed tool registry drives /tools/<slug> routes, dropzone matching, Ctrl+K search, SEO tags, and sitemap.xml. The color hub follows the same setup under /design/<id>.',
-        },
-        usabilityStudy: {
-          intro: 'UX and QA updates across v1.0–v1.6, checked with 10 Vitest suites and 4 Playwright specs.',
-          round1: [
-            'Grew from 6 starter tools to 21 converters (PDF, Office, OCR, media, and Unlock PDF).',
-            'Added a pinned sidebar and a /design hub with 5 color and contrast tools.',
-            'Self-hosted PDF.js assets so offline caching works without external CDNs.',
-          ],
-          round2: [
-            'Added 4 themes (Default, YouTube, Kathea, Green) with Light, Dark, and System modes.',
-            'Softened dark palettes to meet WCAG AA and fixed theme popover overflow on mobile.',
-            'Added file-size caps, size-increase warnings, and cancel buttons for heavy jobs.',
-          ],
-        },
-      },
-      refiningDesign: {
-        mockupsBeforeAfter: [],
-        mainMockups: [
-          {
-            title: 'Utility Hub & Universal Dropzone',
-            image: '/images/devtools.webp',
-            alt: 'DevTools homepage featuring the Universal Dropzone and 21-tool navigation bar',
-          },
-          {
-            title: 'Universal File Converter',
-            image: '/images/devtools-converter.webp',
-            alt: 'DevTools Universal File Converter supporting PDF, Office, spreadsheets, images, and media locally',
-          },
-          {
-            title: 'Design Toolkit Hub',
-            image: '/images/devtools-design.webp',
-            alt: 'DevTools Design Toolkit hub showing searchable client-side color utilities',
-          },
-          {
-            title: 'WCAG Contrast Checker & Live Preview',
-            image: '/images/devtools-contrast.webp',
-            alt: 'DevTools Contrast Checker with RGB sliders, color locks, and live WCAG typography preview',
-          },
-        ],
-        accessibilityConsiderations: [
-          '4 AA Themes: Every light and dark palette meets WCAG AA contrast.',
-          'Keyboard Navigation: Ctrl+K search, Escape close, and 40px navbar targets.',
-          'Built-In A11y Tools: Live WCAG AA/AAA contrast checker and color blindness simulator.',
-        ],
-      },
-      goingForward: {
-        impact: 'Live at devtools-indol.vercel.app (v1.6.0) with 21 file tools, 5 color tools, and offline caching.',
-        whatILearned: 'One typed registry keeps routes, search, and SEO in sync as tools grow.',
-        nextSteps: [
-          'Add CSS, typography, and SVG tools to the Design hub.',
-          'Test WebGPU to speed up local media and OCR jobs.',
-          'Test mobile memory limits on big videos and PDF batches.',
-        ],
-      },
-    },
-  },
-  {
-    id: 'project-5',
-    slug: 'noseknow',
-    name: 'NoseKnow',
-    description:
-      '16-bit pixel-art perfume guessing game with Daily mode and synthesized Web Audio.',
-    category: 'Browser Pixel Game',
-    role: 'Solo Dev · Game UI · QA',
-    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Vitest', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
-    screenshot: '/images/noseknow.webp',
-    screenshotAlt: 'NoseKnow 16-bit pixel-art perfumery guessing game boutique counter stage and scent board',
-    screenshotWidth: 1024,
-    screenshotHeight: 640,
-    repository: 'https://github.com/Nykt04/NoseKnow',
-    liveDemo: 'https://noseknow.vercel.app/',
-    caseStudy: '/projects/noseknow',
-    featured: false,
-    roles: [
-      {
-        title: 'Requirements Analysis',
-        description: 'Structured 30 perfumes, note pyramids, Classic and Daily modes, and 3 difficulties.',
-      },
-      {
-        title: 'Lead Developer',
-        description: 'Built the Phaser 3 shop stage, procedural pixel art, daily RNG, and Web Audio SFX.',
-      },
-      {
-        title: 'UI/UX Design',
-        description: 'Designed the pixel HUD, scent board, receipt modal, and Dark/Light themes.',
-      },
-      {
-        title: 'Quality Assurance',
-        description: 'Tested distractor filters, answer matching, daily seeding, and scoring in 8 Vitest suites.',
-      },
-    ],
-    persona: {
-      name: 'Camille Cruz',
-      role: 'Illustrative Target Persona · Casual Web Gamer',
-      demographics: 'Illustrative Profile · Fragrance Enthusiast & Daily Puzzle Player',
-      age: '23',
-      education: 'BA Communication',
-      hometown: 'Olongapo City, Zambales',
-      family: 'Plays daily browser puzzles during study breaks',
-      occupation: 'Fragrance Hobbyist & Student',
-      quote: 'I like daily guessing games I can finish in two minutes and share without spoiling the answer.',
-      scenario: 'Plays the Daily puzzle on phone or laptop, checks note clues, and shares her receipt.',
-      goals: [
-        'Play a quick daily perfume puzzle with no sign-up.',
-        'Switch from multiple choice to free typing.',
-        'Share scores without spoiling the answer.',
-      ],
-      painPoints: [
-        'Trivia choices often overlap or require an account for streaks.',
-        'Plain text quizzes feel flat without visual or audio cues.',
-        'Pixel UIs get cramped on phone screens.',
-      ],
-      techHabits: [
-        'Plays daily web games on phone and desktop.',
-        'Uses keyboard shortcuts on desktop and taps on mobile.',
-      ],
-    },
-    caseStudyDetail: {
-      overview: {
-        targetUsers: 'Casual web gamers, daily puzzle players, and fragrance fans.',
-        duration: 'December 2026',
-        problem:
-          'Most web trivia games feel like plain forms with unfair choices and slow sprite downloads.',
-        goal: 'Build a fast-loading 16-bit perfume game with procedural art, Web Audio, and Classic/Daily modes.',
-        teamContext: 'Solo TypeScript game on Vercel with 8 Vitest suites.',
-      },
-      understanding: {
-        painPoints: [
-          {
-            title: 'Confusing Wrong Choices',
-            detail:
-              'Filtered Easy options so no wrong bottle shares 2+ shown notes with the answer.',
-          },
-          {
-            title: 'Slow Sprite Loads',
-            detail:
-              'Drew 16-bit bottles, guests, and particles in code, with optional PNG overrides.',
-          },
-          {
-            title: 'One Difficulty Fits All',
-            detail:
-              'Split play into Easy (4 picks), Med (autocomplete), and Hard (free typing with hangman slots).',
-          },
-          {
-            title: 'Flat Text Quiz Feel',
-            detail:
-              'Paired an animated Phaser shop, clickable note spritzes, Web Audio SFX, and a receipt share card.',
-          },
-        ],
-        problemStatement:
-          'Daily puzzle players want a lively, fast-loading guessing game instead of plain text quizzes with unfair clues.',
-        journeyMap: [
-          {
-            stage: '1. Enter Shop',
-            action: 'Opens game and meets guest.',
-            feelings: 'Likes the pixel look.',
-            painPoints: 'Slow image loading.',
-            opportunities: 'Code-drawn 16-bit art.',
-          },
-          {
-            stage: '2. Check Notes',
-            action: 'Reads Top, Heart, Base clues.',
-            feelings: 'Piecing the scent together.',
-            painPoints: 'Weak or obvious hints.',
-            opportunities: '5 progressive -20 pt hints.',
-          },
-          {
-            stage: '3. Guess',
-            action: 'Picks or types in Easy/Med/Hard.',
-            feelings: 'Plays at their own level.',
-            painPoints: 'Spoiled autocomplete.',
-            opportunities: 'Safe filter & hangman slots.',
-          },
-          {
-            stage: '4. Share Receipt',
-            action: 'Views score and timer.',
-            feelings: 'Wants to keep a streak.',
-            painPoints: 'Spoiling the Daily answer.',
-            opportunities: 'Spoiler-free share & local stats.',
-          },
-        ],
-      },
-      startingDesign: {
-        lofiPrototype: {
-          description:
-            'Full-screen Phaser 3 shop stage paired with a responsive DOM HUD, 6 animated guests, and plain TypeScript modules for daily seeding, scoring, and Web Audio.',
-        },
-        usabilityStudy: {
-          intro:
-            'Game rules and UI checks verified across 8 Vitest suites (choices, matching, daily, hints, scoring, stats, data, and audio).',
-          round1: [
-            'Blocked Easy distractors that share 2+ shown notes with the target perfume.',
-            'Kept Med autocomplete spoiler-free with alias and fuzzy matching for all 30 perfumes.',
-            'Added calendar-day Daily seeding with a localStorage replay lock and midnight countdown.',
-          ],
-          round2: [
-            'Added Dark Velvet and Vintage Parchment themes with instant reload restore.',
-            'Wired keyboard shortcuts ([1-4] picks, [H] hints, [M] mute, [Enter]/[Space], [Esc]).',
-            'Scaled the Phaser canvas with ResizeObserver so pixel art stays sharp on mobile.',
-          ],
-        },
-      },
-      refiningDesign: {
-        mockupsBeforeAfter: [],
-        mainMockups: [
-          {
-            title: 'Boutique Counter & Scent Board (Dark Velvet)',
-            image: '/images/noseknow.webp',
-            alt: 'NoseKnow Dark Velvet theme showing animated guest, top/heart/base scent board, and 4-bottle Easy picks',
-          },
-          {
-            title: 'Vintage Parchment Light Theme',
-            image: '/images/noseknow-light.webp',
-            alt: 'NoseKnow Light Vintage Parchment theme with matching pixel-art counter and high-contrast HUD',
-          },
-          {
-            title: 'Progressive Hint Drawer',
-            image: '/images/noseknow-hints.webp',
-            alt: 'NoseKnow expanded hint bar offering Brand, Decade, Family, 1st Letter, and Extra Note clues',
-          },
-          {
-            title: 'Daily Challenge & Hard Hangman Mode',
-            image: '/images/noseknow-daily.webp',
-            alt: 'NoseKnow Daily mode on Hard difficulty with live hangman letter slots and text input',
-          },
-        ],
-        accessibilityConsiderations: [
-          'Keyboard Controls: 1-4 picks, H hints, M mute, Enter/Space continue, and Escape close.',
-          'Two High-Contrast Themes: Dark Velvet and Vintage Parchment with visible focus rings and audio mute.',
-          'Live Regions & Dialogs: Uses aria-live updates, native <dialog> modals, and responsive scaling.',
-        ],
-      },
-      goingForward: {
-        impact: 'Live at noseknow.vercel.app with 30 perfumes, 6 guests, Classic and Daily modes, and no external sprites.',
-        whatILearned: 'Keeping game rules in plain TypeScript outside Phaser makes edge cases easy to test.',
-        nextSteps: [
-          'Add custom pixel-art PNG bottle overrides in /public/assets/.',
-          'Add more perfumes and scent notes past the first 30.',
-          'Add a reduced-motion toggle for particles and typewriter text.',
         ],
       },
     },
