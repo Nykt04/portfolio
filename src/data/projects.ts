@@ -8,7 +8,7 @@ export const projects: PortfolioProject[] = [
     slug: 'check8',
     name: 'Check8',
     description:
-      'Mobile QR clearance portal replacing paper sign-off slips for Gordon College CCS.',
+      'Mobile QR clearance portal for Gordon College CCS, replacing paper slips.',
     category: 'Full-Stack Web App',
     role: 'Full-Stack & Requirements',
     technologies: ['JavaScript', 'Node.js', 'Express', 'HTML5 / CSS3', 'QR Code API', 'Supabase', 'Vercel'],
@@ -18,25 +18,25 @@ export const projects: PortfolioProject[] = [
     screenshotHeight: 865,
     repository: '',
     liveDemo: '',
-    accessNotice: 'Internal Gordon College CCS system (private team repository).',
+    accessNotice: 'Internal Gordon College CCS system; private repo.',
     caseStudy: '/projects/check8',
     featured: true,
     roles: [
       {
         title: 'Requirements Analysis',
-        description: 'Mapped physical office clearance steps into digital hold states.',
+        description: 'Turned physical clearance steps into digital hold states.',
       },
       {
         title: 'Main Contributor (Full-Stack)',
-        description: 'Built Node.js/Express clearance routes, QR tokens, and role dashboards.',
+        description: 'Built Express clearance routes, QR tokens, and role dashboards.',
       },
       {
         title: 'UI/UX Design',
-        description: 'Designed the mobile QR pass, status badges, and Student ID fallback.',
+        description: 'Designed the mobile QR pass, status badges, and ID search fallback.',
       },
       {
         title: 'Quality Assurance',
-        description: 'Tested role guards, duplicate scans, and low-light QR readability.',
+        description: 'Tested role guards, duplicate scans, and low-light QR scans.',
       },
     ],
     persona: {
@@ -69,31 +69,31 @@ export const projects: PortfolioProject[] = [
       overview: {
         targetUsers: 'Gordon College CCS students, lab/library staff, council, and faculty.',
         duration: 'April 2026 – November 2026',
-        problem: 'Paper clearance slips cause long queues and reset progress if lost.',
-        goal: 'Track clearance stations on mobile with one-scan QR sign-offs.',
-        teamContext: 'Internal CCS team repository; led core backend routes and UI.',
+        problem: 'Paper slips cause long lines and reset progress if lost.',
+        goal: 'Let students track stations on their phone and clear with one QR scan.',
+        teamContext: 'Internal CCS team repo; led core backend routes and UI.',
       },
       understanding: {
         painPoints: [
           {
-            title: 'Blindly Waiting in Line',
-            detail: 'Put an itemized office checklist upfront before students queue.',
+            title: 'Waiting in the Wrong Line',
+            detail: 'Showed an itemized office checklist before students line up.',
           },
           {
             title: 'Lost Paper Slips',
-            detail: 'Replaced fragile paper forms with a synced digital QR pass.',
+            detail: 'Replaced paper forms with a synced digital QR pass.',
           },
           {
             title: 'Vague "Pending" Labels',
-            detail: 'Added instructor hold notes directly beside each pending row.',
+            detail: 'Put instructor hold notes beside each pending row.',
           },
           {
             title: 'Slow Manual Lookups',
-            detail: 'Paired live camera QR scanning with manual Student ID search.',
+            detail: 'Paired camera QR scanning with manual Student ID search.',
           },
         ],
         problemStatement:
-          'CCS students need mobile clearance tracking and QR sign-offs because paper slips get lost and blind queues waste finals time.',
+          'CCS students need mobile clearance tracking and QR sign-offs so lost slips and blind lines do not waste finals week.',
         journeyMap: [
           {
             stage: '1. Check Status',
@@ -127,43 +127,43 @@ export const projects: PortfolioProject[] = [
       },
       startingDesign: {
         lofiPrototype: {
-          description: '6-screen flow: Login, Student Pass, Events, Admin, Instructor, and Payment Desk.',
+          description: '6 screens: Login, Student Pass, Events, Admin, Instructor, and Payment Desk.',
           url: 'https://www.figma.com/design/wAT7RW50UdD6mVIZp0bBeQ/CHECK8-%E2%80%94-Low-Fidelity-Wireframes?node-id=0-1&p=f&t=ppyDvmAMFJ44Doie-0',
           image: '/images/check8-lofi-flow.webp',
           alt: 'Check8 6-screen low-fidelity wireframes from Figma',
         },
         usabilityStudy: {
           round1: [
-            'Paired status colors with explicit Cleared and Pending labels.',
-            'Added manual Student ID lookup beside the camera scanner.',
-            'Placed instructor hold notes directly inside pending rows.',
+            'Added Cleared and Pending text beside status colors.',
+            'Added manual Student ID lookup next to the camera scanner.',
+            'Put instructor hold notes inside pending rows.',
           ],
           round2: [
-            'Isolated the QR code on a white card for low-light scans.',
-            'Separated student and instructor tools into dedicated dashboards.',
-            'Added approval timestamps for a verifiable audit trail.',
+            'Put the QR code on a white card for dim screens.',
+            'Split student and instructor tools into separate dashboards.',
+            'Added approval timestamps for a clear record.',
           ],
         },
       },
       refiningDesign: {
         mockupsBeforeAfter: [
           {
-            title: 'High-Contrast QR Verification Pass',
-            notes: 'Placed the QR code on a white card with ID and scan status.',
-            before: 'Dark-background QR struggled to scan in low light.',
+            title: 'High-Contrast QR Pass',
+            notes: 'Moved the QR code onto a white card with ID and scan status.',
+            before: 'Dark QR background failed to scan in dim rooms.',
             beforeImage: '/images/check8-before-qr.webp',
             beforeAlt: 'Low-contrast QR code on a dark card background',
-            after: 'White Verification Pass card with student details and scan status.',
+            after: 'White pass card with student details and scan status.',
             afterImage: '/images/check8-after-qr.webp',
             afterAlt: 'Check8 Verification Pass showing high-contrast white QR code',
           },
           {
-            title: 'Clear Status Labels Beyond Color',
-            notes: 'Replaced unlabeled dots with explicit Cleared/Pending badges and notes.',
-            before: 'Color-only dots forced students to guess status meaning.',
+            title: 'Status Labels Beyond Color',
+            notes: 'Replaced plain dots with Cleared/Pending badges and notes.',
+            before: 'Color-only dots left students guessing.',
             beforeImage: '/images/check8-before-status.webp',
             beforeAlt: 'Clearance list showing small color dots without text labels',
-            after: 'Explicit Cleared/Pending badges, progress bar, and notes.',
+            after: 'Cleared/Pending badges, progress bar, and notes.',
             afterImage: '/images/check8-after-status.webp',
             afterAlt: 'Check8 Clearance status table with text badges and instructor notes',
           },
@@ -201,18 +201,18 @@ export const projects: PortfolioProject[] = [
           },
         ],
         accessibilityConsiderations: [
-          'Text + Border Status: Cleared and Pending pills never rely on color alone.',
-          'Thumb-Sized Controls: Buttons and tabs meet mobile touch targets.',
-          'Responsive Stacking: Tables and QR cards fit phones without horizontal scroll.',
+          'Text + Border Status: Cleared and Pending badges never rely on color alone.',
+          'Thumb-Sized Controls: Buttons and tabs fit mobile touch targets.',
+          'Responsive Stacking: Tables and QR cards fit phones without side scrolling.',
         ],
       },
       goingForward: {
-        impact: 'Replaced Gordon College CCS paper slips with trackable QR clearance.',
-        whatILearned: 'Always pair camera scanners with manual ID fallback for hardware reliability.',
+        impact: 'Replaced paper slips at Gordon College CCS with trackable QR sign-offs.',
+        whatILearned: 'Camera scanners fail in dim rooms, so always add a manual ID fallback.',
         nextSteps: [
           'Export printable PDF clearance summaries.',
-          'Display live office hours per signatory desk.',
-          'Expand checkpoints across semester events.',
+          'Show live office hours for each desk.',
+          'Add checkpoints for semester events.',
         ],
       },
     },
@@ -221,8 +221,7 @@ export const projects: PortfolioProject[] = [
     id: 'featured-project',
     slug: 'ace-it',
     name: 'ACE IT',
-    description:
-      'Distraction-free study app with AI flashcard generation and active recall.',
+    description: 'Clean study app with AI flashcards and active recall.',
     category: 'EdTech Web App',
     role: 'PM · Lead Dev · QA',
     technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'Supabase', 'Vercel', 'Figma'],
@@ -237,19 +236,19 @@ export const projects: PortfolioProject[] = [
     roles: [
       {
         title: 'Project Manager',
-        description: 'Scoped sprints, prioritized features, and aligned design with code.',
+        description: 'Scoped sprints, set priorities, and kept design and code aligned.',
       },
       {
         title: 'Lead Developer',
-        description: 'Built Next.js views, TypeScript components, Supabase auth, and AI routes.',
+        description: 'Built Next.js pages, TypeScript components, Supabase auth, and AI routes.',
       },
       {
         title: 'Quality Assurance',
-        description: 'Verified auth flows, WCAG 2.2 AA contrast, and keyboard navigation.',
+        description: 'Checked auth flows, WCAG 2.2 AA contrast, and keyboard navigation.',
       },
       {
         title: 'Requirements Analysis',
-        description: 'Translated student study habits into Supabase schemas and deck flows.',
+        description: 'Turned student study habits into Supabase schemas and deck flows.',
       },
     ],
     persona: {
@@ -280,33 +279,33 @@ export const projects: PortfolioProject[] = [
     },
     caseStudyDetail: {
       overview: {
-        targetUsers: 'College and senior high students studying dense lecture slides.',
+        targetUsers: 'College and senior high students reviewing dense lecture slides.',
         duration: 'August 2025 – November 2025',
-        problem: 'Manual flashcard typing is slow and existing apps paywall AI or clutter screens.',
-        goal: 'Offer one quiet workspace to upload notes, generate cards, and drill recall.',
-        teamContext: 'Led sprint planning, requirements, QA, and Next.js full-stack build.',
+        problem: 'Typing cards by hand is slow, and most study apps paywall AI or crowd the screen.',
+        goal: 'Give students one quiet place to upload notes, generate cards, and review.',
+        teamContext: 'Led sprint planning, requirements, QA, and the Next.js build.',
       },
       understanding: {
         painPoints: [
           {
-            title: 'Slow Manual Card Setup',
-            detail: 'Added file upload and AI generation alongside manual card editing.',
+            title: 'Slow Manual Setup',
+            detail: 'Added file uploads and AI generation beside manual editing.',
           },
           {
-            title: 'Jumping Between Apps',
-            detail: 'Unified deck authoring, uploads, and quiz mode in one workspace.',
+            title: 'Switching Between Apps',
+            detail: 'Combined deck creation, uploads, and quizzes in one view.',
           },
           {
-            title: 'Harsh Late-Night Screens',
-            detail: 'Designed a calm, ad-free dark theme for night review.',
+            title: 'Harsh Night Screens',
+            detail: 'Built an ad-free dark theme for late-night study.',
           },
           {
-            title: 'Unsynced Study Progress',
-            detail: 'Connected Supabase auth so decks sync across phone and laptop.',
+            title: 'Unsynced Progress',
+            detail: 'Used Supabase auth to sync decks across phone and laptop.',
           },
         ],
         problemStatement:
-          'Students need a fast way to turn lecture outlines into flashcards because manual setup steals exam prep time.',
+          'Students need a faster way to turn lecture slides into flashcards instead of typing them before exams.',
         journeyMap: [
           {
             stage: '1. Sign In',
@@ -340,43 +339,43 @@ export const projects: PortfolioProject[] = [
       },
       startingDesign: {
         lofiPrototype: {
-          description: '6-screen flow: Auth, Dashboard, AI Generator, Deck Cards, Flashcards, and Quiz Mode.',
+          description: '6 screens: Auth, Dashboard, AI Generator, Deck Cards, Flashcards, and Quiz Mode.',
           url: 'https://www.figma.com/design/nEYnHjFgojJYzfRzm8BEjr/ACE-IT-%E2%80%94-Low-Fidelity-Wireframes?node-id=2-2&p=f&t=MimFHK2uCKnydipz-0',
           image: '/images/ace-it-lofi-flow.webp',
           alt: 'ACE IT 6-screen low-fidelity wireframes from Figma',
         },
         usabilityStudy: {
           round1: [
-            'Added clear Terms and Privacy consent steps before login.',
-            'Moved navigation into a drawer to keep study headers quiet.',
+            'Added Terms and Privacy consent before login.',
+            'Moved navigation into a drawer to keep study headers uncluttered.',
             'Split Create, Upload, and AI Generate into three starter cards.',
           ],
           round2: [
-            'Tuned dark-mode contrast for comfortable midnight reading.',
-            'Added Google OAuth alongside Email/Password login.',
-            'Anchored recall controls near the bottom for mobile reach.',
+            'Adjusted dark-mode contrast for late-night reading.',
+            'Added Google Sign-In beside Email/Password login.',
+            'Moved recall buttons to the bottom for thumb reach.',
           ],
         },
       },
       refiningDesign: {
         mockupsBeforeAfter: [
           {
-            title: 'Onboarding & Consent Flow',
-            notes: 'Added a 3-step onboarding and privacy preview before sign-in.',
-            before: 'Direct login wall with zero product or privacy context.',
+            title: 'Onboarding & Consent',
+            notes: 'Added a 3-step intro and privacy screen before sign-in.',
+            before: 'Direct login screen with no product or privacy info.',
             beforeImage: '/images/ace-it-before-onboarding.webp',
             beforeAlt: 'Direct login wall without onboarding context',
-            after: '3-step onboarding and consent preview before account login.',
+            after: '3-step intro and consent screen before login.',
             afterImage: '/images/ace-it-after-onboarding.webp',
             afterAlt: 'Sequential onboarding and consent flow for ACE IT',
           },
           {
-            title: 'Flexible Sign-In Options',
+            title: 'Flexible Sign-In',
             notes: 'Added Google Sign-In and password reset beside email login.',
-            before: 'Email-only form without OAuth or password recovery.',
+            before: 'Email-only form with no OAuth or password reset.',
             beforeImage: '/images/ace-it-before-auth.webp',
             beforeAlt: 'Early email-only login form',
-            after: 'Sign-In card with Email, Forgot Password, and Google OAuth.',
+            after: 'Sign-in card with Email, Forgot Password, and Google.',
             afterImage: '/images/ace-it.webp',
             afterAlt: 'ACE IT live login screen with Email and Google Sign-In',
           },
@@ -414,18 +413,18 @@ export const projects: PortfolioProject[] = [
           },
         ],
         accessibilityConsiderations: [
-          'Low-Glare Contrast: Crisp text on calm dark surfaces prevents eye strain.',
-          'Full Keyboard Study: Spacebar card flips and clean Tab order across modes.',
-          'Mobile-First Stacking: Decks and quizzes fit narrow viewports with zero scroll.',
+          'Low-Glare Contrast: Readable text on dark surfaces for long study sessions.',
+          'Keyboard Study: Spacebar flips cards and Tab moves cleanly across modes.',
+          'Mobile Stacking: Decks and quizzes fit small screens without side scrolling.',
         ],
       },
       goingForward: {
-        impact: 'Live at ace-it-ten.vercel.app, giving students an ad-free AI study workspace.',
-        whatILearned: 'Stripping dashboard noise directly improves study speed and retention.',
+        impact: 'Live at ace-it-ten.vercel.app as an ad-free AI study tool for students.',
+        whatILearned: 'Cutting dashboard clutter makes reviewing faster and easier to stick with.',
         nextSteps: [
-          'Add spaced-repetition scheduling for missed cards.',
-          'Expand PDF and slide deck file parsing.',
-          'Run full screen-reader audit across quiz states.',
+          'Add spaced repetition for missed cards.',
+          'Improve PDF and slide file parsing.',
+          'Run a full screen-reader check on quiz mode.',
         ],
       },
     },
@@ -434,8 +433,7 @@ export const projects: PortfolioProject[] = [
     id: 'project-2',
     slug: 'crhs-web',
     name: 'CRHS Web',
-    description:
-      'Fast mobile-first school portal built for prepaid mobile data.',
+    description: 'Fast mobile school portal built for prepaid data.',
     category: 'School Web Portal',
     role: 'Lead Frontend & UI',
     technologies: ['HTML5', 'CSS3 / Flexbox & Grid', 'JavaScript (ES6+)', 'Responsive Design', 'Vercel'],
@@ -450,19 +448,19 @@ export const projects: PortfolioProject[] = [
     roles: [
       {
         title: 'UI/UX Designer',
-        description: 'Designed high-contrast, mobile-first layouts for parents and students.',
+        description: 'Designed high-contrast mobile layouts for parents and students.',
       },
       {
         title: 'Lead Frontend Developer',
-        description: 'Built semantic HTML5, CSS Grid/Flexbox, and vanilla JS with zero bloat.',
+        description: 'Wrote plain HTML5, CSS Grid/Flexbox, and vanilla JS with no frameworks.',
       },
       {
         title: 'Quality Assurance',
-        description: 'Checked responsive breakpoints, link integrity, and light/dark contrast.',
+        description: 'Checked breakpoints, links, and light/dark contrast.',
       },
       {
         title: 'Content Architecture',
-        description: 'Structured bulletins, admissions steps, and faculty under clear headings.',
+        description: 'Organized notices, enrollment steps, and faculty under clear headings.',
       },
     ],
     persona: {
@@ -495,31 +493,31 @@ export const projects: PortfolioProject[] = [
       overview: {
         targetUsers: 'High school students, parents, incoming enrollees, and faculty.',
         duration: 'July 2026 – August 2026',
-        problem: 'Official memos and enrollment guides get buried in social feeds and slow sites.',
-        goal: 'Ship a lightweight portal that loads fast on cellular data in two taps.',
-        teamContext: 'Designed UI architecture and coded the zero-framework frontend.',
+        problem: 'School memos and enrollment steps get buried in social feeds and slow pages.',
+        goal: 'Build a light portal that loads fast on prepaid data and takes two taps to use.',
+        teamContext: 'Designed the layout and coded the vanilla frontend.',
       },
       understanding: {
         painPoints: [
           {
             title: 'Notices Buried in Chats',
-            detail: 'Placed official announcements and enrollment links directly on home.',
+            detail: 'Put announcements and enrollment links right on the home page.',
           },
           {
             title: 'Slow Prepaid Loads',
-            detail: 'Used lean HTML, CSS, and vanilla JS to eliminate bundle overhead.',
+            detail: 'Used plain HTML, CSS, and vanilla JS to keep page size small.',
           },
           {
             title: 'Unlabeled Icon Menus',
-            detail: 'Paired the menu icon with a visible "Menu" text label.',
+            detail: 'Added a visible "Menu" label beside the menu icon.',
           },
           {
             title: 'Hidden Admissions Info',
-            detail: 'Added an Enroll CTA and dedicated Admissions and Contact pages.',
+            detail: 'Added an Enroll button and dedicated Admissions and Contact pages.',
           },
         ],
         problemStatement:
-          'Parents and students need a fast mobile school portal because social feeds bury official enrollment steps.',
+          'Parents and students need a fast mobile school site instead of digging through group chats for enrollment dates.',
         journeyMap: [
           {
             stage: '1. Land on Home',
@@ -553,43 +551,43 @@ export const projects: PortfolioProject[] = [
       },
       startingDesign: {
         lofiPrototype: {
-          description: '6-screen flow: Home, Nav Drawer, Curriculum, Admissions, Faculty, and News.',
+          description: '6 screens: Home, Nav Drawer, Curriculum, Admissions, Faculty, and News.',
           url: 'https://www.figma.com/design/yFPXRCpF5VLj3cXnQIT0Mv',
           image: '/images/crhs-lofi-flow.webp',
           alt: 'CRHS Web 6-screen low-fidelity wireframes from Figma',
         },
         usabilityStudy: {
           round1: [
-            'Added a visible "Menu" label beside the navigation icon.',
-            'Placed DepEd accreditation and admissions highlights under the hero.',
-            'Grouped drawer links into Academics and Campus Life sections.',
+            'Added a "Menu" label next to the nav icon.',
+            'Put DepEd ID and admissions links under the hero.',
+            'Grouped drawer links into Academics and Campus Life.',
           ],
           round2: [
-            'Added a light/dark toggle with school green and gold accents.',
-            'Structured Admissions into a 4-step enrollment guide and FAQ.',
-            'Added category filter chips on the News page.',
+            'Added a light/dark toggle with school green and gold.',
+            'Turned Admissions into a 4-step guide and FAQ.',
+            'Added category filters on the News page.',
           ],
         },
       },
       refiningDesign: {
         mockupsBeforeAfter: [
           {
-            title: 'Organized Navigation & Labeled Menu',
-            notes: 'Upgraded flat unlabeled links into a labeled, grouped Menu drawer.',
-            before: 'Unlabeled icon opening an ungrouped link list.',
+            title: 'Labeled Menu Drawer',
+            notes: 'Replaced flat icon links with a labeled, grouped menu drawer.',
+            before: 'Unlabeled icon opening a flat list of links.',
             beforeImage: '/images/crhs-before-nav.webp',
             beforeAlt: 'Early CRHS Portal navigation draft with unlabeled icon',
-            after: 'Labeled Menu drawer with grouped links and school contacts.',
+            after: 'Labeled menu drawer with grouped links and contacts.',
             afterImage: '/images/crhs-menu.webp',
             afterAlt: 'CRHS Web navigation drawer showing grouped links',
           },
           {
-            title: 'Visual Branding & Readability',
-            notes: 'Applied school colors, DepEd ID badge, and campus photo across themes.',
-            before: 'Unstyled draft without school crest, colors, or campus photo.',
+            title: 'School Branding & Readability',
+            notes: 'Added school colors, DepEd ID badge, and campus photo.',
+            before: 'Plain draft without crest, colors, or photo.',
             beforeImage: '/images/crhs-before-hero.webp',
             beforeAlt: 'Early unstyled CRHS homepage draft',
-            after: 'Branded homepage with campus photo and DepEd ID 301016 badge.',
+            after: 'Branded homepage with campus photo and DepEd ID 301016.',
             afterImage: '/images/crhs-home.webp',
             afterAlt: 'CRHS Web polished homepage with school branding and campus photo',
           },
@@ -617,17 +615,17 @@ export const projects: PortfolioProject[] = [
           },
         ],
         accessibilityConsiderations: [
-          'Daylight Contrast: High-contrast text remains legible outdoors and in dark mode.',
-          'Labeled Controls: Labeled Menu button and semantic headings aid screen readers.',
-          'Low-Data Performance: Zero framework overhead ensures instant loads on cellular data.',
+          'Daylight Contrast: High-contrast text stays readable outdoors and in dark mode.',
+          'Labeled Controls: Visible Menu label and semantic headings help screen readers.',
+          'Low-Data Speed: Plain HTML and CSS load fast on prepaid mobile data.',
         ],
       },
       goingForward: {
-        impact: 'Centralized official CRHS news and enrollment guides at crhs-web.vercel.app.',
-        whatILearned: 'Lean HTML/CSS directly improves access for families on budget devices.',
+        impact: 'Put official CRHS notices and enrollment guides online at crhs-web.vercel.app.',
+        whatILearned: 'Plain HTML and CSS make a real difference for families on budget phones.',
         nextSteps: [
-          'Add a lightweight CMS for staff notices.',
-          'Provide a Tagalog / English toggle.',
+          'Add a simple CMS for staff notices.',
+          'Add a Tagalog / English toggle.',
           'Offer printable enrollment checklists.',
         ],
       },
@@ -638,10 +636,10 @@ export const projects: PortfolioProject[] = [
     slug: 'devtools',
     name: 'DevTools',
     description:
-      'Privacy-first, offline-ready browser hub for file conversion, compression, PDF tools, and UI color utilities.',
+      'Offline browser hub for local file conversion, PDF tools, and UI color checks.',
     category: 'Web Utility PWA',
     role: 'Solo Dev · UI/UX · QA',
-    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vercel'],
+    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vitest', 'Vercel'],
     screenshot: '/images/devtools.webp',
     screenshotAlt: 'DevTools browser-local file conversion, compression, and design utility hub homepage',
     screenshotWidth: 1024,
@@ -653,22 +651,19 @@ export const projects: PortfolioProject[] = [
     roles: [
       {
         title: 'Requirements Analysis',
-        description: 'Scoped 21 browser-local file tools and 5 UI design utilities around a zero-upload privacy model.',
+        description: 'Scoped 21 local file tools and 5 color tools with no file uploads.',
       },
       {
         title: 'Lead Developer',
-        description:
-          'Built registry-driven Next.js App Router tools, lazy WASM/Canvas/ONNX engines, QPDF unlock API, and Serwist offline PWA.',
+        description: 'Built Next.js tools, lazy WASM/Canvas engines, QPDF unlock API, and offline PWA.',
       },
       {
         title: 'UI/UX Design',
-        description:
-          'Designed the universal file dropzone, Ctrl+K command palette, pinned utilities sidebar, and 4 WCAG AA light/dark themes.',
+        description: 'Designed the universal dropzone, Ctrl+K search, pinned sidebar, and 4 AA themes.',
       },
       {
         title: 'Quality Assurance',
-        description:
-          'Verified conversion pipelines, memory guardrails, and core flows with Vitest unit suites and Playwright E2E smoke tests.',
+        description: 'Tested conversion pipelines and memory limits with Vitest and Playwright.',
       },
     ],
     persona: {
@@ -680,105 +675,101 @@ export const projects: PortfolioProject[] = [
       hometown: 'Olongapo City, Zambales',
       family: 'Shares laptop across coursework and side projects',
       occupation: 'Student & Freelance Designer',
-      quote: 'I just want to convert a PDF or compress images without uploading private docs or hitting paywalls.',
-      scenario: 'Converts lecture PDFs to Word/Excel, removes product backgrounds, and checks UI color contrast offline.',
+      quote: 'I just want to convert a PDF or shrink images without uploading private files or hitting paywalls.',
+      scenario: 'Converts lecture PDFs, removes backgrounds, and checks UI contrast offline.',
       goals: [
-        'Convert and compress sensitive files without uploading them to third-party servers.',
-        'Jump straight to any file or color tool from one universal dropzone or Ctrl+K search.',
-        'Use core document, image, and color utilities even with unstable or offline internet.',
+        'Convert and compress private files without uploading them.',
+        'Open any tool fast from one dropzone or Ctrl+K.',
+        'Use core file and color tools offline.',
       ],
       painPoints: [
-        'Online file converters cap daily tasks, add watermarks, or upload private PDFs to remote clouds.',
-        'Installing separate desktop apps just to merge PDFs, compress videos, or check WCAG contrast.',
-        'Juggling ad-heavy tabs for everyday file and UI color conversions.',
+        'Web converters cap daily use, add watermarks, or upload private files.',
+        'Installing separate apps just to merge PDFs or check contrast.',
+        'Ad-heavy tabs for basic file tasks.',
       ],
       techHabits: [
-        'Prefers keyboard shortcuts (Ctrl+K) and dark mode for long study or design sessions.',
-        'Works on browser-first tools across laptop and phone.',
+        'Uses Ctrl+K shortcuts and dark mode.',
+        'Works in the browser on laptop and phone.',
       ],
     },
     caseStudyDetail: {
       overview: {
-        targetUsers: 'Students, developers, and creators needing fast, private file and UI color tools.',
+        targetUsers: 'Students, developers, and designers needing private file and color tools.',
         duration: 'December 2026 (v1.0 – v1.6)',
         problem:
-          'Most web converters upload private documents to remote servers, throttle usage, or scatter tools behind cluttered ads.',
-        goal: 'Run 21 file/media utilities and 5 UI color tools locally in the browser with offline PWA support.',
-        teamContext: 'Solo project from architecture spec to v1.6.0 Vercel deployment.',
+          'Most web converters upload private files to remote servers, limit daily tasks, or bury tools in ads.',
+        goal: 'Run 21 file tools and 5 color tools locally in the browser, even offline.',
+        teamContext: 'Solo project, from design to v1.6.0 on Vercel.',
       },
       understanding: {
         painPoints: [
           {
-            title: 'Privacy Risk on Remote Uploads',
+            title: 'Remote Upload Risk',
             detail:
-              'Processed images, PDFs, Office docs, OCR, ZIPs, and video locally via Canvas, WebAssembly, and on-device AI.',
+              'Ran image, PDF, Office, OCR, ZIP, and video tools locally with Canvas, WASM, and on-device AI.',
           },
           {
             title: 'Heavy Initial Bundles',
-            detail:
-              'Lazy-loaded heavy WASM and ONNX engines (FFmpeg, background removal, PDF.js) only when a tool runs.',
+            detail: 'Lazy-loaded FFmpeg, background removal, and PDF.js only when a tool opens.',
           },
           {
-            title: 'Slow Tool Discovery',
-            detail:
-              'Added a homepage Universal Dropzone with MIME/extension auto-routing and a Ctrl+K command palette.',
+            title: 'Slow Tool Search',
+            detail: 'Added a dropzone that detects file types plus a Ctrl+K command palette.',
           },
           {
-            title: 'No Offline Reliability',
-            detail:
-              'Configured Serwist service worker precaching and self-hosted PDF.js assets so cached tools run offline.',
+            title: 'Offline Breakage',
+            detail: 'Precached tools and self-hosted PDF.js assets with Serwist so they work offline.',
           },
         ],
         problemStatement:
-          'Users handling sensitive documents and media need a fast, zero-upload browser suite because cloud converters expose private files and break offline.',
+          'People handling private files need local browser tools because cloud converters upload sensitive docs and fail offline.',
         journeyMap: [
           {
             stage: '1. Drop or Search',
-            action: 'Drops a file or presses Ctrl+K.',
-            feelings: 'Wants instant routing.',
-            painPoints: 'Hunting through long menus.',
-            opportunities: 'Auto-detected matching tools.',
+            action: 'Drops a file or hits Ctrl+K.',
+            feelings: 'Wants the right tool fast.',
+            painPoints: 'Hunting through menus.',
+            opportunities: 'Auto-matched tools.',
           },
           {
             stage: '2. Local Handoff',
-            action: 'Opens matched /tools/<slug> view.',
-            feelings: 'Reassured files stay local.',
-            painPoints: 'Re-selecting the same file.',
-            opportunities: 'Ephemeral in-memory handoff.',
+            action: 'Opens the matched tool.',
+            feelings: 'Sure files stay local.',
+            painPoints: 'Re-picking the same file.',
+            opportunities: 'In-memory file handoff.',
           },
           {
             stage: '3. Process Locally',
-            action: 'Tracks progress or cancels anytime.',
-            feelings: 'Informed on heavy WASM runs.',
-            painPoints: 'Frozen tabs or opaque errors.',
-            opportunities: 'Two-phase progress & size caps.',
+            action: 'Watches progress or cancels.',
+            feelings: 'Knows what WASM is doing.',
+            painPoints: 'Frozen tabs or vague errors.',
+            opportunities: 'Progress bars & size caps.',
           },
           {
-            stage: '4. Export & Reuse',
-            action: 'Downloads output or batch ZIP.',
-            feelings: 'Confident in zero-upload privacy.',
-            painPoints: 'Re-downloading models offline.',
-            opportunities: 'PWA caching & ObjectURL cleanup.',
+            stage: '4. Download',
+            action: 'Saves the file or ZIP.',
+            feelings: 'No server upload needed.',
+            painPoints: 'Re-downloading offline models.',
+            opportunities: 'PWA cache & memory cleanup.',
           },
         ],
       },
       startingDesign: {
         lofiPrototype: {
           description:
-            'Registry-driven architecture: one typed ToolDef drives static /tools/<slug> routes, Universal Dropzone matching, Ctrl+K search, SEO metadata, and sitemap.xml; the Design Toolkit mirrors the pattern under /design/<id>.',
+            'One typed tool registry drives /tools/<slug> routes, dropzone matching, Ctrl+K search, SEO tags, and sitemap.xml. The color hub follows the same setup under /design/<id>.',
         },
         usabilityStudy: {
-          intro:
-            'Iterative UX and QA refinements shipped across v1.0–v1.6 and verified with 10 Vitest unit suites and 4 Playwright E2E specs.',
+          intro: 'UX and QA updates across v1.0–v1.6, checked with 10 Vitest suites and 4 Playwright specs.',
           round1: [
-            'Expanded from a 6-tool MVP to 21 dedicated converters (PDF to/from Word, Excel, PowerPoint, PDF/A, OCR, HTML/Scan to PDF, media, and Unlock PDF).',
-            'Added a pinned utilities sidebar and a dedicated /design hub with 5 client-side color and WCAG contrast tools.',
-            'Self-hosted PDF.js cmaps, fonts, and WASM assets so Serwist precaching works reliably offline.',
+            'Grew from 6 starter tools to 21 converters (PDF, Office, OCR, media, and Unlock PDF).',
+            'Added a pinned sidebar and a /design hub with 5 color and contrast tools.',
+            'Self-hosted PDF.js assets so offline caching works without external CDNs.',
           ],
           round2: [
-            'Shipped 4 standalone themes (Default, YouTube, Kathea, Green) with independent Light, Dark, and System modes.',
-            'Tuned dark-mode palettes for lower glare with WCAG AA contrast and fixed ThemePicker popover overflow on narrow screens.',
-            'Added soft/hard file-size caps, honest size-increase notices, and AbortController / FFmpeg cancellation controls.',
+            'Added 4 themes (Default, YouTube, Kathea, Green) with Light, Dark, and System modes.',
+            'Softened dark palettes to meet WCAG AA and fixed theme popover overflow on mobile.',
+            'Added file-size caps, size-increase warnings, and cancel buttons for heavy jobs.',
           ],
         },
       },
@@ -807,18 +798,18 @@ export const projects: PortfolioProject[] = [
           },
         ],
         accessibilityConsiderations: [
-          'WCAG AA Multi-Theme Tokens: Calibrated all 4 light/dark palettes with semantic tokens and zero cross-theme bleed.',
-          'Keyboard-First Navigation: Full Ctrl+K command palette search, Escape dismissal, and uniform 40px navbar targets.',
-          'Built-In A11y Utilities: Includes a live WCAG AA/AAA Contrast Checker with auto-fix and a 4-mode color blindness simulator.',
+          '4 AA Themes: Every light and dark palette meets WCAG AA contrast.',
+          'Keyboard Navigation: Ctrl+K search, Escape close, and 40px navbar targets.',
+          'Built-In A11y Tools: Live WCAG AA/AAA contrast checker and color blindness simulator.',
         ],
       },
       goingForward: {
-        impact: 'Live at devtools-indol.vercel.app (v1.6.0) with 21 file utilities, 5 design tools, and offline PWA caching.',
-        whatILearned: 'A single typed registry prevents routing, search, and SEO drift as a multi-tool app scales.',
+        impact: 'Live at devtools-indol.vercel.app (v1.6.0) with 21 file tools, 5 color tools, and offline caching.',
+        whatILearned: 'One typed registry keeps routes, search, and SEO in sync as tools grow.',
         nextSteps: [
-          'Expand Design Toolkit beyond Phase 1 Color into CSS, Typography, and SVG utilities.',
-          'Explore optional WebGPU acceleration for faster local media and OCR workloads.',
-          'Benchmark real-device mobile memory limits on large video and multi-file PDF batches.',
+          'Add CSS, typography, and SVG tools to the Design hub.',
+          'Test WebGPU to speed up local media and OCR jobs.',
+          'Test mobile memory limits on big videos and PDF batches.',
         ],
       },
     },
@@ -828,10 +819,10 @@ export const projects: PortfolioProject[] = [
     slug: 'noseknow',
     name: 'NoseKnow',
     description:
-      'Cozy 16-bit pixel-art perfumery guessing game with procedural textures, Daily mode, and synthesized Web Audio.',
+      '16-bit pixel-art perfume guessing game with Daily mode and synthesized Web Audio.',
     category: 'Browser Pixel Game',
     role: 'Solo Dev · Game UI · QA',
-    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
+    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Vitest', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
     screenshot: '/images/noseknow.webp',
     screenshotAlt: 'NoseKnow 16-bit pixel-art perfumery guessing game boutique counter stage and scent board',
     screenshotWidth: 1024,
@@ -843,23 +834,19 @@ export const projects: PortfolioProject[] = [
     roles: [
       {
         title: 'Requirements Analysis',
-        description:
-          'Modeled 30 iconic fragrances, top/heart/base note pyramids, Classic vs. Daily rules, and 3 difficulty tiers.',
+        description: 'Structured 30 perfumes, note pyramids, Classic and Daily modes, and 3 difficulties.',
       },
       {
         title: 'Lead Developer',
-        description:
-          'Engineered the Phaser 3 boutique stage, procedural 16-bit pixel textures, deterministic daily RNG, and Web Audio synthesizer.',
+        description: 'Built the Phaser 3 shop stage, procedural pixel art, daily RNG, and Web Audio SFX.',
       },
       {
         title: 'UI/UX Design',
-        description:
-          'Crafted the neo-brutalist pixel HUD, interactive scent board, thermal receipt modal, and Dark Velvet / Vintage Parchment themes.',
+        description: 'Designed the pixel HUD, scent board, receipt modal, and Dark/Light themes.',
       },
       {
         title: 'Quality Assurance',
-        description:
-          'Covered option de-duplication, answer matching, daily seeding, hints, scoring, and stats across 8 Vitest test suites.',
+        description: 'Tested distractor filters, answer matching, daily seeding, and scoring in 8 Vitest suites.',
       },
     ],
     persona: {
@@ -871,105 +858,105 @@ export const projects: PortfolioProject[] = [
       hometown: 'Olongapo City, Zambales',
       family: 'Plays daily browser puzzles during study breaks',
       occupation: 'Fragrance Hobbyist & Student',
-      quote: 'I love daily guessing games I can finish in two minutes and share without spoiling the answer.',
-      scenario: 'Plays the Daily perfume puzzle on mobile or laptop, inspects note clues, and shares her thermal receipt.',
+      quote: 'I like daily guessing games I can finish in two minutes and share without spoiling the answer.',
+      scenario: 'Plays the Daily puzzle on phone or laptop, checks note clues, and shares her receipt.',
       goals: [
-        'Play a quick daily fragrance puzzle with zero sign-up or downloads.',
-        'Scale challenge from relaxed multiple choice to free-text recall.',
-        'Share daily scores cleanly without spoiling the answer for friends.',
+        'Play a quick daily perfume puzzle with no sign-up.',
+        'Switch from multiple choice to free typing.',
+        'Share scores without spoiling the answer.',
       ],
       painPoints: [
-        'Trivia games often show ambiguous distractors or require accounts to track streaks.',
-        'Static text quizzes lack tactile visual and audio feedback.',
-        'Pixel-art UIs easily become cramped or unreadable on narrow screens.',
+        'Trivia choices often overlap or require an account for streaks.',
+        'Plain text quizzes feel flat without visual or audio cues.',
+        'Pixel UIs get cramped on phone screens.',
       ],
       techHabits: [
-        'Plays daily browser games on desktop and phone.',
-        'Uses keyboard shortcuts on desktop and quick taps on mobile.',
+        'Plays daily web games on phone and desktop.',
+        'Uses keyboard shortcuts on desktop and taps on mobile.',
       ],
     },
     caseStudyDetail: {
       overview: {
-        targetUsers: 'Casual browser gamers, daily puzzle fans, and fragrance enthusiasts.',
+        targetUsers: 'Casual web gamers, daily puzzle players, and fragrance fans.',
         duration: 'December 2026',
         problem:
-          'Most web trivia games feel like static forms without atmosphere, balanced choices, or instant zero-asset load speed.',
-        goal: 'Deliver an instant-loading 16-bit perfumery game with procedural art, synthesized audio, and replayable Classic and Daily modes.',
-        teamContext: 'Solo TypeScript game build deployed on Vercel with Vitest coverage.',
+          'Most web trivia games feel like plain forms with unfair choices and slow sprite downloads.',
+        goal: 'Build a fast-loading 16-bit perfume game with procedural art, Web Audio, and Classic/Daily modes.',
+        teamContext: 'Solo TypeScript game on Vercel with 8 Vitest suites.',
       },
       understanding: {
         painPoints: [
           {
-            title: 'Ambiguous Multiple-Choice Distractors',
+            title: 'Confusing Wrong Choices',
             detail:
-              'Wrote a choice builder guaranteeing no wrong bottle in Easy mode shares 2+ displayed notes with the answer.',
+              'Filtered Easy options so no wrong bottle shares 2+ shown notes with the answer.',
           },
           {
-            title: 'Slow External Sprite Loads',
+            title: 'Slow Sprite Loads',
             detail:
-              'Generated 16-bit pixel-art bottles, guests, notes, and particle effects procedurally with drop-in PNG override support.',
+              'Drew 16-bit bottles, guests, and particles in code, with optional PNG overrides.',
           },
           {
-            title: 'One-Size Difficulty',
+            title: 'One Difficulty Fits All',
             detail:
-              'Split play into Easy (4-bottle picks), Med (non-spoiling autocomplete), and Hard (free typing with live hangman slots).',
+              'Split play into Easy (4 picks), Med (autocomplete), and Hard (free typing with hangman slots).',
           },
           {
-            title: 'Static Trivia Feel',
+            title: 'Flat Text Quiz Feel',
             detail:
-              'Paired an animated Phaser boutique counter, clickable note spritzes, and procedural Web Audio SFX with a thermal share receipt.',
+              'Paired an animated Phaser shop, clickable note spritzes, Web Audio SFX, and a receipt share card.',
           },
         ],
         problemStatement:
-          'Daily puzzle players want a tactile, instant-loading guessing game because plain text quizzes lack personality and fair hint progression.',
+          'Daily puzzle players want a lively, fast-loading guessing game instead of plain text quizzes with unfair clues.',
         journeyMap: [
           {
-            stage: '1. Enter Boutique',
-            action: 'Loads stage & greets animated guest.',
-            feelings: 'Drawn into pixel atmosphere.',
-            painPoints: 'Slow sprite loading screens.',
-            opportunities: 'Procedural 16-bit canvas textures.',
+            stage: '1. Enter Shop',
+            action: 'Opens game and meets guest.',
+            feelings: 'Likes the pixel look.',
+            painPoints: 'Slow image loading.',
+            opportunities: 'Code-drawn 16-bit art.',
           },
           {
-            stage: '2. Inspect Notes',
-            action: 'Taps Top, Heart, Base notes or [H].',
-            feelings: 'Curious solving scent pyramid.',
-            painPoints: 'Too-easy or useless clues.',
-            opportunities: '5 progressive -20 pt hint options.',
+            stage: '2. Check Notes',
+            action: 'Reads Top, Heart, Base clues.',
+            feelings: 'Piecing the scent together.',
+            painPoints: 'Weak or obvious hints.',
+            opportunities: '5 progressive -20 pt hints.',
           },
           {
-            stage: '3. Pick or Type',
-            action: 'Guesses via Easy, Med, or Hard.',
-            feelings: 'Challenged at chosen skill level.',
-            painPoints: 'Spoiled autocomplete options.',
-            opportunities: 'Non-spoiling filter & hangman slots.',
+            stage: '3. Guess',
+            action: 'Picks or types in Easy/Med/Hard.',
+            feelings: 'Plays at their own level.',
+            painPoints: 'Spoiled autocomplete.',
+            opportunities: 'Safe filter & hangman slots.',
           },
           {
-            stage: '4. Receipt & Share',
-            action: 'Views score receipt & countdown.',
-            feelings: 'Proud of clean streak.',
+            stage: '4. Share Receipt',
+            action: 'Views score and timer.',
+            feelings: 'Wants to keep a streak.',
             painPoints: 'Spoiling the Daily answer.',
-            opportunities: 'Spoiler-free emoji share & local stats.',
+            opportunities: 'Spoiler-free share & local stats.',
           },
         ],
       },
       startingDesign: {
         lofiPrototype: {
           description:
-            'Dual-layer game architecture: full-viewport Phaser 3 pixel-art stage (BootScene + ShopStageScene) paired with a responsive DOM HUD, 6 animated guest personas, and pure TypeScript systems for daily seeding, scoring, and Web Audio.',
+            'Full-screen Phaser 3 shop stage paired with a responsive DOM HUD, 6 animated guests, and plain TypeScript modules for daily seeding, scoring, and Web Audio.',
         },
         usabilityStudy: {
           intro:
-            'Gameplay balancing and UI polish verified across 8 Vitest unit suites (choices, matching, daily, hints, scoring, stats, data, and audio).',
+            'Game rules and UI checks verified across 8 Vitest suites (choices, matching, daily, hints, scoring, stats, data, and audio).',
           round1: [
-            'Enforced Easy-mode distractor filtering so wrong bottles never overlap 2+ visible notes with the target fragrance.',
-            'Kept Med autocomplete non-spoiling while supporting aliases and fuzzy matching across all 30 perfumes.',
-            'Implemented deterministic calendar-day Daily seeding with localStorage replay lock and live midnight countdown.',
+            'Blocked Easy distractors that share 2+ shown notes with the target perfume.',
+            'Kept Med autocomplete spoiler-free with alias and fuzzy matching for all 30 perfumes.',
+            'Added calendar-day Daily seeding with a localStorage replay lock and midnight countdown.',
           ],
           round2: [
-            'Added Dark Velvet and Light Vintage Parchment themes with instant pre-paint localStorage theme restore.',
-            'Wired full keyboard controls ([1-4] picks, [H] hints, [M] mute, [Enter]/[Space] continue, [Esc] dialogs).',
-            'Scaled logical canvas resolution dynamically via ResizeObserver so pixel art stays crisp across desktop and mobile.',
+            'Added Dark Velvet and Vintage Parchment themes with instant reload restore.',
+            'Wired keyboard shortcuts ([1-4] picks, [H] hints, [M] mute, [Enter]/[Space], [Esc]).',
+            'Scaled the Phaser canvas with ResizeObserver so pixel art stays sharp on mobile.',
           ],
         },
       },
@@ -998,18 +985,18 @@ export const projects: PortfolioProject[] = [
           },
         ],
         accessibilityConsiderations: [
-          'Full Keyboard Controls: Supports 1-4 selection, H hints, M audio mute, Enter/Space progression, and Escape modal close.',
-          'Dual Theme Contrast: Switchable Dark Velvet and Light Vintage Parchment palettes with clear focus outlines and audio mute.',
-          'Live Status & Semantic Dialogs: Uses aria-live gameplay regions, native <dialog> receipts/modals, and crisp viewport scaling.',
+          'Keyboard Controls: 1-4 picks, H hints, M mute, Enter/Space continue, and Escape close.',
+          'Two High-Contrast Themes: Dark Velvet and Vintage Parchment with visible focus rings and audio mute.',
+          'Live Regions & Dialogs: Uses aria-live updates, native <dialog> modals, and responsive scaling.',
         ],
       },
       goingForward: {
-        impact: 'Live at noseknow.vercel.app with 30 perfumes, 6 animated guests, Classic & Daily modes, and zero external sprite files.',
-        whatILearned: 'Separating pure TypeScript game rules from Phaser rendering makes gameplay edge cases fast to unit-test.',
+        impact: 'Live at noseknow.vercel.app with 30 perfumes, 6 guests, Classic and Daily modes, and no external sprites.',
+        whatILearned: 'Keeping game rules in plain TypeScript outside Phaser makes edge cases easy to test.',
         nextSteps: [
-          'Add optional custom pixel-art PNG overrides under /public/assets/ for richer bottle silhouettes.',
-          'Expand the fragrance catalog and scent note library beyond the initial 30 perfumes.',
-          'Add a reduced-motion toggle for spritz particles and dialogue typewriter speed.',
+          'Add custom pixel-art PNG bottle overrides in /public/assets/.',
+          'Add more perfumes and scent notes past the first 30.',
+          'Add a reduced-motion toggle for particles and typewriter text.',
         ],
       },
     },

@@ -8,12 +8,12 @@ Personal portfolio and software engineering case studies for **Gian Karlo C. Reg
 
 All personal data, project entries, certifications, and links are centralized in [`src/data/portfolio.ts`](src/data/portfolio.ts) and [`src/data/projects.ts`](src/data/projects.ts):
 
-1. **Check8** *(Flagship Case Study)* — Web-based QR clearance portal for Gordon College, College of Computer Studies students.
-   - **Access Notice:** Check8 is an exclusive internal system developed for **Gordon College, College of Computer Studies** inside a private department/team repository.
-2. **ACE IT** — Distraction-free study web app with AI flashcard generation and active recall ([Live Site](https://ace-it-ten.vercel.app/) · [Repository](https://github.com/Nykt04/_AceIt)).
-3. **CRHS Web** — Lightweight public school portal for Castillejos Resettlement High School, DepEd ID `301016` ([Live Site](https://crhs-web.vercel.app/home.html) · [Repository](https://github.com/Nykt04/CRHS_Web)).
-4. **DevTools** — Privacy-first, offline-ready browser hub for file conversion, compression, PDF tools, and UI color utilities ([Live Site](https://devtools-indol.vercel.app/) · [Repository](https://github.com/Nykt04/devtools)).
-5. **NoseKnow** — Cozy 16-bit pixel-art perfumery guessing game built with Phaser 3, TypeScript, Vite, and procedural Web Audio ([Live Site](https://noseknow.vercel.app/) · [Repository](https://github.com/Nykt04/NoseKnow)).
+1. **Check8** *(Flagship Case Study)* — Mobile QR clearance portal for Gordon College CCS, replacing paper slips.
+   - **Access Notice:** Internal Gordon College CCS system in a private team repo.
+2. **ACE IT** — Clean study app with AI flashcards and active recall ([Live Site](https://ace-it-ten.vercel.app/) · [Repository](https://github.com/Nykt04/_AceIt)).
+3. **CRHS Web** — Fast mobile school portal for Castillejos Resettlement High School, DepEd ID `301016` ([Live Site](https://crhs-web.vercel.app/home.html) · [Repository](https://github.com/Nykt04/CRHS_Web)).
+4. **DevTools** — Offline browser hub for local file conversion, PDF tools, and UI color checks ([Live Site](https://devtools-indol.vercel.app/) · [Repository](https://github.com/Nykt04/devtools)).
+5. **NoseKnow** — 16-bit pixel-art perfume guessing game built with Phaser 3, TypeScript, Vite, and Web Audio ([Live Site](https://noseknow.vercel.app/) · [Repository](https://github.com/Nykt04/NoseKnow)).
 
 ## Folder Structure
 
@@ -103,11 +103,11 @@ src/
 ### 1. Visual System & Color Tokens
 
 - Defined semantic CSS tokens in `src/styles/ui-tokens.css` supporting both **Crisp Off-White** light mode (`#fafafa` / `#ffffff`, `#09090b` ink, `#3f3f46` slate accent) and **Matte Black** dark mode (`#121213` / `#1a1a1c`, `#f7f6f3` ink, `#f2ede4` warm-cream accent).
-- Calibrated muted text (`--g400` at `100 100 108` light / `150 150 158` dark) to satisfy **WCAG 2.2 AA** 4.5:1+ contrast rather than sacrificing readability for aesthetics.
-- Unified typography on `Geist` across headings, prose, and technical indices, paired with Lucide and Simple Icons SVGs (zero emojis).
+- Tuned muted text (`--g400` at `100 100 108` light / `150 150 158` dark) to meet **WCAG 2.2 AA** 4.5:1 contrast.
+- Used `Geist` across headings, prose, and labels, with Lucide and Simple Icons SVGs (no emojis).
 
 ### 2. Accessibility (WCAG 2.2 Level AA)
 
-- **Landmarks & Skip Link**: Semantic `<header>`, `<aside>`, `<main>`, `<section>`, `<article>`, and `<footer>` structure plus a keyboard-revealed `.skip-link` to `#main`.
-- **Keyboard Operability & Focus Management**: Shared `trapTabKey` focus trapping and trigger focus restoration across the mobile drawer, `Alt+K` Quick Jump palette, credential modal, and shared `ImageLightbox`; workflow tabs implement `role="tablist"` with roving `tabIndex` and `ArrowLeft`/`ArrowRight` switching.
-- **Motion & Sizing**: Theme circular reveal, entrance fades, and smooth scroll respect `prefers-reduced-motion: reduce`; primary/secondary action buttons enforce a 44px minimum height; status badges and links pair clear text labels with color/borders rather than relying on color alone.
+- **Landmarks & Skip Link**: Semantic `<header>`, `<aside>`, `<main>`, `<section>`, `<article>`, and `<footer>` landmarks plus a keyboard `.skip-link` to `#main`.
+- **Keyboard & Focus**: Shared `trapTabKey` focus trap and focus return across the mobile drawer, `Alt+K` Quick Jump palette, credential modal, and `ImageLightbox`.
+- **Motion & Targets**: Theme transitions, fades, and smooth scroll respect `prefers-reduced-motion: reduce`. Action buttons stay at least 44px tall, and status badges pair text with borders so state never depends on color alone.

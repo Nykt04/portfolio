@@ -36,18 +36,22 @@ export const portfolio = {
     { name: 'Figma', category: 'Design', description: 'Wireframes and UI prototypes.' },
     { name: 'Photoshop', category: 'Design', description: 'Photo retouching (TESDA NC III).' },
     { name: 'Illustrator', category: 'Design', description: 'Vector graphics and icons (TESDA NC III).' },
-    { name: 'Canva', category: 'Design', description: 'Slide decks and visual summaries.' },
-    { name: 'Git', category: 'Workflow', description: 'Version control and team branching.' },
+    { name: 'Canva', category: 'Design', description: 'Slide decks and visuals.' },
+    { name: 'Git', category: 'Workflow', description: 'Version control and branching.' },
     { name: 'GitHub', category: 'Workflow', description: 'Repo hosting and pull requests.' },
     { name: 'Vercel', category: 'Cloud', description: 'Frontend hosting and previews.' },
-    { name: 'Supabase', category: 'Cloud', description: 'Auth and PostgreSQL storage.' },
-    { name: 'React', category: 'Frameworks', description: 'Reusable UI components.' },
-    { name: 'Next.js', category: 'Frameworks', description: 'Full-stack routing and API endpoints.' },
-    { name: 'Tailwind', category: 'Frameworks', description: 'Consistent layout and spacing tokens.' },
+    { name: 'Supabase', category: 'Cloud', description: 'Auth and PostgreSQL.' },
+    { name: 'React', category: 'Frameworks', description: 'UI components.' },
+    { name: 'Next.js', category: 'Frameworks', description: 'App routing and API routes.' },
+    { name: 'Tailwind', category: 'Frameworks', description: 'Utility CSS styling.' },
     { name: 'Node.js', category: 'Backend', description: 'Express APIs for Check8.' },
+    { name: 'Phaser 3', category: 'Frameworks', description: '2D game engine for NoseKnow.' },
+    { name: 'Vite', category: 'Workflow', description: 'Build tool for NoseKnow and this site.' },
+    { name: 'Vitest', category: 'Workflow', description: 'Unit tests for NoseKnow and DevTools.' },
+    { name: 'Web Audio API', category: 'Web APIs', description: 'Synthesized game audio in NoseKnow.' },
   ],
   roles: [
-    { title: 'Project Manager', description: 'Sprint planning, milestones & team delivery.' },
+    { title: 'Project Manager', description: 'Sprints, milestones, and delivery.' },
     {
       title: 'Lead Developer',
       description: 'React, Next.js, TypeScript & Node.js APIs.',
@@ -79,8 +83,7 @@ export const portfolio = {
       credentialUrl: 'https://www.tesda.gov.ph/',
       image: '/certificates/tesda-nc3-visual-graphic-design.webp',
       skills: ['UI Design', 'UX Design', 'Visual Graphics', 'Logo & Branding', 'Print Media'],
-      description:
-        'Philippine TVET National Certificate III covering UI/UX design, logo branding, and print media layout.',
+      description: 'TESDA NC III for UI/UX, branding, and print layout.',
     },
     {
       id: 'cert-python-2',
@@ -91,8 +94,7 @@ export const portfolio = {
       credentialUrl: 'https://www.netacad.com/',
       image: '/certificates/python-essentials-2.webp',
       skills: ['Python', 'OOP', 'Modules & Packages', 'Exception Handling'],
-      description:
-        'DICT-ITU course covering Python OOP, modules, generators, file handling, and custom exceptions.',
+      description: 'DICT-ITU course on Python OOP, modules, generators, and file handling.',
     },
     {
       id: 'cert-python-1',
@@ -103,8 +105,7 @@ export const portfolio = {
       credentialUrl: 'https://www.netacad.com/',
       image: '/certificates/python-essentials-1.webp',
       skills: ['Python', 'Data Types', 'Control Flow', 'Functions'],
-      description:
-        'DICT-ITU course covering Python data types, control flow, collections, functions, and problem solving.',
+      description: 'DICT-ITU course on Python basics, control flow, collections, and functions.',
     },
     {
       id: 'cert-fortinet-nse1',
@@ -115,8 +116,7 @@ export const portfolio = {
       credentialUrl: 'https://training.fortinet.com/admin/tool/certificate/index.php',
       image: '/certificates/fortinet-nse1.webp',
       skills: ['Cybersecurity', 'Network Security', 'Threat Landscape', 'InfoSec'],
-      description:
-        'Fortinet certification covering cyber threats, social engineering defense, and cloud security basics.',
+      description: 'Covers cyber threats, social engineering, and cloud security basics.',
     },
     {
       id: 'cert-css-essentials',

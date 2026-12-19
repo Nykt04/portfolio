@@ -8,6 +8,8 @@ import {
   siSupabase,
   siTypescript,
   siVercel,
+  siVite,
+  siVitest,
 } from 'simple-icons';
 import { designIcons } from './icons/designIcons';
 import { editorIcons } from './icons/editorIcons';
@@ -22,6 +24,8 @@ export const techIcons: Record<string, { path: string }> = {
   GitHub: siGithub,
   Vercel: siVercel,
   Supabase: siSupabase,
+  Vite: siVite,
+  Vitest: siVitest,
   Photoshop: designIcons.adobephotoshop,
   Illustrator: designIcons.adobeillustrator,
   Canva: designIcons.canva,

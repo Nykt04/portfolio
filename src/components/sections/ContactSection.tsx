@@ -115,11 +115,11 @@ export function ContactSection() {
         setErrorText(data.error);
       } else {
         setStatus('error');
-        setErrorText("Couldn't send your message right now. Please try again or use your email app below.");
+        setErrorText("Couldn't send right now. Try again or use your email app below.");
       }
     } catch {
       setStatus('error');
-      setErrorText("Couldn't reach the contact service. Please try again or use your email app below.");
+      setErrorText("Couldn't reach the mail service. Try again or use your email app below.");
     } finally {
       window.clearTimeout(timeoutId);
     }
@@ -161,7 +161,7 @@ export function ContactSection() {
           <div className="lg:col-span-7">
             <p className="font-pixel text-2xl font-bold text-[rgb(var(--ink))]">Let’s talk.</p>
             <p className="mt-2 max-w-prose text-[14.5px] leading-relaxed text-[rgb(var(--g600))]">
-              Send a message directly or reach out through my channels.
+              Send a message here or reach out below.
             </p>
 
             {hasMailTarget ? (
@@ -263,7 +263,7 @@ export function ContactSection() {
                         aria-hidden="true"
                         className="mt-0.5 shrink-0 text-[rgb(var(--accent))]"
                       />
-                      <span>Message sent! Your email has been delivered.</span>
+                      <span>Message sent. Thanks for reaching out.</span>
                     </div>
                   )}
 

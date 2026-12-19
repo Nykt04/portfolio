@@ -25,7 +25,7 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     name: 'Check8',
     category: 'Full-Stack Web App',
     description:
-      'Check8 (Full-Stack Web App) case study by Gian Karlo C. Reguindin: Mobile QR clearance portal replacing paper sign-off slips for Gordon College CCS.',
+      'Check8 case study by Gian Karlo C. Reguindin: Mobile QR clearance portal for Gordon College CCS, replacing paper slips.',
     screenshot: '/images/check8.webp',
     technologies: ['JavaScript', 'Node.js', 'Express', 'HTML5 / CSS3', 'QR Code API', 'Supabase', 'Vercel'],
   },
@@ -34,7 +34,7 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     name: 'ACE IT',
     category: 'EdTech Web App',
     description:
-      'ACE IT (EdTech Web App) case study by Gian Karlo C. Reguindin: Distraction-free study app with AI flashcard generation and active recall.',
+      'ACE IT case study by Gian Karlo C. Reguindin: Clean study app with AI flashcards and active recall.',
     screenshot: '/images/ace-it.webp',
     technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'Supabase', 'Vercel', 'Figma'],
     liveDemo: 'https://ace-it-ten.vercel.app/',
@@ -45,7 +45,7 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     name: 'CRHS Web',
     category: 'School Web Portal',
     description:
-      'CRHS Web (School Web Portal) case study by Gian Karlo C. Reguindin: Fast mobile-first school portal built for prepaid mobile data.',
+      'CRHS Web case study by Gian Karlo C. Reguindin: Fast mobile school portal built for prepaid data.',
     screenshot: '/images/crhs-web.webp',
     technologies: ['HTML5', 'CSS3 / Flexbox & Grid', 'JavaScript (ES6+)', 'Responsive Design', 'Vercel'],
     liveDemo: 'https://crhs-web.vercel.app/home.html',
@@ -56,9 +56,9 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     name: 'DevTools',
     category: 'Web Utility PWA',
     description:
-      'DevTools (Web Utility PWA) case study by Gian Karlo C. Reguindin: Privacy-first, offline-ready browser hub for file conversion, compression, PDF tools, and UI color utilities.',
+      'DevTools case study by Gian Karlo C. Reguindin: Offline browser hub for local file conversion, PDF tools, and UI color checks.',
     screenshot: '/images/devtools.webp',
-    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vercel'],
+    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vitest', 'Vercel'],
     liveDemo: 'https://devtools-indol.vercel.app/',
     repository: 'https://github.com/Nykt04/devtools',
   },
@@ -67,9 +67,9 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     name: 'NoseKnow',
     category: 'Browser Pixel Game',
     description:
-      'NoseKnow (Browser Pixel Game) case study by Gian Karlo C. Reguindin: Cozy 16-bit pixel-art perfumery guessing game with procedural textures, Daily mode, and synthesized Web Audio.',
+      'NoseKnow case study by Gian Karlo C. Reguindin: 16-bit pixel-art perfume guessing game with Daily mode and synthesized Web Audio.',
     screenshot: '/images/noseknow.webp',
-    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
+    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Vitest', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
     liveDemo: 'https://noseknow.vercel.app/',
     repository: 'https://github.com/Nykt04/NoseKnow',
   },
