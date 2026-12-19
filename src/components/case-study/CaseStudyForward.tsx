@@ -87,7 +87,7 @@ export function CaseStudyForward({
               <ArrowRight size={14} aria-hidden="true" />
             </a>
           )}
-          <a href="#work" className="bryl-btn-secondary">
+          <a href="/#work" className="bryl-btn-secondary">
             <ArrowLeft size={14} aria-hidden="true" />
             <span>Back to All Projects</span>
           </a>

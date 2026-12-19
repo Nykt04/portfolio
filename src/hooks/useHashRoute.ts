@@ -163,9 +163,10 @@ export function useHashRoute(
       const url = new URL(anchor.href, window.location.origin);
       if (url.origin !== window.location.origin) return;
 
-      const isProjectRoute = Boolean(resolveProjectSlugFromPath(url.pathname));
+      const isHashOnly = rawHref.startsWith('#');
+      const isProjectRoute = !isHashOnly && Boolean(resolveProjectSlugFromPath(url.pathname));
       const isHomeAnchorFromSubroute =
-        rawHref.startsWith('#') &&
+        isHashOnly &&
         !rawHref.startsWith('#case-study-') &&
         window.location.pathname !== '/' &&
         window.location.pathname !== '/index.html';

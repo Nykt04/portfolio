@@ -28,7 +28,7 @@ export function CaseStudyHeader({ currentProject, allProjects, detail }: CaseStu
     <>
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[rgb(var(--g200))] pb-6">
         <a
-          href="#work"
+          href="/#work"
           className="inline-flex items-center gap-1.5 font-mono text-[12px] text-[rgb(var(--accent))] hover:underline"
         >
           <ArrowLeft size={14} aria-hidden="true" />
