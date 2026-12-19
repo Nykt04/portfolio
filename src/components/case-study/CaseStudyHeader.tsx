@@ -36,7 +36,7 @@ export function CaseStudyHeader({ currentProject, allProjects, detail }: CaseStu
         </a>
 
         <div className="flex flex-wrap items-center gap-5" role="navigation" aria-label="Switch project case study">
-          {allProjects.slice(0, 4).map((item) => {
+          {allProjects.map((item) => {
             const active = item.id === currentProject.id;
             return (
               <a

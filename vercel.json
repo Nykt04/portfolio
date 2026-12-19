@@ -1,7 +1,7 @@
 {
   "rewrites": [
     {
-      "source": "/((?!api/|assets/|images/|certificates/|favicon\\.svg|404\\.html|robots\\.txt|sitemap\\.xml|google30391b88666746d4\\.html|projects/(?:check8|ace-it|crhs-web)/?$).*)",
+      "source": "/((?!api/|assets/|images/|certificates/|favicon\\.svg|404\\.html|robots\\.txt|sitemap\\.xml|google30391b88666746d4\\.html|projects/(?:check8|ace-it|crhs-web|devtools|noseknow)/?$).*)",
       "destination": "/index.html"
     }
   ]

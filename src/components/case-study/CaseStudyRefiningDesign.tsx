@@ -82,58 +82,60 @@ export function CaseStudyRefiningDesign({
         headingClassName="font-pixel text-lg font-bold text-[rgb(var(--ink))]"
       />
 
-      <div className="space-y-6">
-        <h3 className="font-mono text-[11px] uppercase tracking-wider text-[rgb(var(--accent))]">
-          Before &amp; After Usability Study
-        </h3>
-        {refiningDesign.mockupsBeforeAfter.map((comp) => (
-          <div key={comp.title} className="border border-[rgb(var(--g200))] bg-[rgb(var(--surface))] p-5 sm:p-6">
-            <h4 className="text-[15px] font-semibold text-[rgb(var(--ink))]">{comp.title}</h4>
-            <p className="mt-1.5 max-w-prose text-[13.5px] leading-relaxed text-[rgb(var(--g600))]">{comp.notes}</p>
-            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="border border-dashed border-[rgb(var(--g300))] bg-[rgb(var(--bg))] p-3 font-mono text-[11.5px] text-[rgb(var(--g500))]">
-                <span className="block font-semibold text-[rgb(var(--ink))]">Before</span>
-                {comp.beforeImage && (
-                  <div className="my-2 border border-[rgb(var(--g200))]">
-                    <ZoomableImage
-                      src={comp.beforeImage}
-                      alt={comp.beforeAlt || `${comp.title} before usability study`}
-                      title={`${comp.title} (Before)`}
-                      imgClassName="block aspect-[16/10] w-full object-cover object-top"
-                      onZoom={onZoom}
-                    />
-                  </div>
-                )}
-                {!comp.beforeImage && comp.beforeWireframe && (
-                  <LegacyWireframeFallback variant={comp.beforeWireframe} title={comp.title} />
-                )}
-                <p className="mt-1">{comp.before}</p>
-              </div>
-              <div
-                className={`border ${
-                  comp.afterImage ? 'border-[rgb(var(--accent)/0.5)]' : 'border-dashed border-[rgb(var(--accent)/0.5)]'
-                } bg-[rgb(var(--bg))] p-3 font-mono text-[11.5px] text-[rgb(var(--g500))]`}
-              >
-                <span className="block font-semibold text-[rgb(var(--accent))]">After</span>
-                {comp.afterImage && (
-                  <div className="my-2 border border-[rgb(var(--g200))] bg-[rgb(var(--surface))]">
-                    <ZoomableImage
-                      src={comp.afterImage}
-                      alt={comp.afterAlt || `${comp.title} after usability study`}
-                      title={`${comp.title} (After)`}
-                      imgClassName="block aspect-[16/10] w-full object-contain"
-                      onZoom={onZoom}
-                    />
-                  </div>
-                )}
-                <p className="mt-1">{comp.after}</p>
+      {refiningDesign.mockupsBeforeAfter.length > 0 && (
+        <div className="space-y-6">
+          <h3 className="font-mono text-[11px] uppercase tracking-wider text-[rgb(var(--accent))]">
+            Before &amp; After Usability Study
+          </h3>
+          {refiningDesign.mockupsBeforeAfter.map((comp) => (
+            <div key={comp.title} className="border border-[rgb(var(--g200))] bg-[rgb(var(--surface))] p-5 sm:p-6">
+              <h4 className="text-[15px] font-semibold text-[rgb(var(--ink))]">{comp.title}</h4>
+              <p className="mt-1.5 max-w-prose text-[13.5px] leading-relaxed text-[rgb(var(--g600))]">{comp.notes}</p>
+              <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div className="border border-dashed border-[rgb(var(--g300))] bg-[rgb(var(--bg))] p-3 font-mono text-[11.5px] text-[rgb(var(--g500))]">
+                  <span className="block font-semibold text-[rgb(var(--ink))]">Before</span>
+                  {comp.beforeImage && (
+                    <div className="my-2 border border-[rgb(var(--g200))]">
+                      <ZoomableImage
+                        src={comp.beforeImage}
+                        alt={comp.beforeAlt || `${comp.title} before usability study`}
+                        title={`${comp.title} (Before)`}
+                        imgClassName="block aspect-[16/10] w-full object-cover object-top"
+                        onZoom={onZoom}
+                      />
+                    </div>
+                  )}
+                  {!comp.beforeImage && comp.beforeWireframe && (
+                    <LegacyWireframeFallback variant={comp.beforeWireframe} title={comp.title} />
+                  )}
+                  <p className="mt-1">{comp.before}</p>
+                </div>
+                <div
+                  className={`border ${
+                    comp.afterImage ? 'border-[rgb(var(--accent)/0.5)]' : 'border-dashed border-[rgb(var(--accent)/0.5)]'
+                  } bg-[rgb(var(--bg))] p-3 font-mono text-[11.5px] text-[rgb(var(--g500))]`}
+                >
+                  <span className="block font-semibold text-[rgb(var(--accent))]">After</span>
+                  {comp.afterImage && (
+                    <div className="my-2 border border-[rgb(var(--g200))] bg-[rgb(var(--surface))]">
+                      <ZoomableImage
+                        src={comp.afterImage}
+                        alt={comp.afterAlt || `${comp.title} after usability study`}
+                        title={`${comp.title} (After)`}
+                        imgClassName="block aspect-[16/10] w-full object-contain"
+                        onZoom={onZoom}
+                      />
+                    </div>
+                  )}
+                  <p className="mt-1">{comp.after}</p>
+                </div>
               </div>
             </div>
-          </div>
-        ))}
-      </div>
+          ))}
+        </div>
+      )}
 
-      <div className="mt-10">
+      <div className={refiningDesign.mockupsBeforeAfter.length > 0 ? 'mt-10' : ''}>
         <h3 className="font-mono text-[11px] uppercase tracking-wider text-[rgb(var(--accent))]">
           Main Screens
         </h3>

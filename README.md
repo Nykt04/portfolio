@@ -2,35 +2,7 @@
 
 Personal portfolio and software engineering case studies for **Gian Karlo C. Reguindin** (3rd Year BSCS, Gordon College), built with React 19, TypeScript, Tailwind CSS v4, and Vite.
 
-## Setup & Deployment
-
-### Local Development
-
-```bash
-npm install
-npm run dev
-```
-
-Opens locally at `http://127.0.0.1:5173/`.
-
-### Production Build
-
-```bash
-npm run build
-npm run preview
-```
-
-Type-checks with `tsc -b` and outputs static production assets into `dist/`.
-
-### Hosting & Custom Domain Options (Before Publishing)
-
-> Domain names below are candidates only—check live availability and ask for owner approval before purchasing anything. Pricing varies by registrar promo and currency rates; verify current checkout rates before registering.
-
-| Provider / Role | Cost Summary | Notes |
-| --- | --- | --- |
-| **Vercel** (Static Hosting) | Free Hobby tier for personal/student sites | Instant Git deploys (`npm run build` -> `dist`) |
-| **Cloudflare Pages** (Static Hosting) | Free tier with unlimited bandwidth | Fast global CDN; easy pairing with Cloudflare Registrar DNS |
-| **Porkbun / Cloudflare Registrar** (`.com` or `.dev` domain) | Typically ~$10–$15/yr registration & renewal (at-cost on Cloudflare) | Candidate names: `gianreguindin.dev`, `giankarlo.dev`, `gianreguindin.com` (check availability first) |
+**Live Site:** [https://www.reguindingiankarlo.dev/](https://www.reguindingiankarlo.dev/)
 
 ## Documented Projects & Case Studies
 
@@ -40,6 +12,8 @@ All personal data, project entries, certifications, and links are centralized in
    - **Access Notice:** Check8 is an exclusive internal system developed for **Gordon College, College of Computer Studies** inside a private department/team repository.
 2. **ACE IT** — Distraction-free study web app with AI flashcard generation and active recall ([Live Site](https://ace-it-ten.vercel.app/) · [Repository](https://github.com/Nykt04/_AceIt)).
 3. **CRHS Web** — Lightweight public school portal for Castillejos Resettlement High School, DepEd ID `301016` ([Live Site](https://crhs-web.vercel.app/home.html) · [Repository](https://github.com/Nykt04/CRHS_Web)).
+4. **DevTools** — Privacy-first, offline-ready browser hub for file conversion, compression, PDF tools, and UI color utilities ([Live Site](https://devtools-indol.vercel.app/) · [Repository](https://github.com/Nykt04/devtools)).
+5. **NoseKnow** — Cozy 16-bit pixel-art perfumery guessing game built with Phaser 3, TypeScript, Vite, and procedural Web Audio ([Live Site](https://noseknow.vercel.app/) · [Repository](https://github.com/Nykt04/NoseKnow)).
 
 ## Folder Structure
 

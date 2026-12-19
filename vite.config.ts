@@ -51,6 +51,28 @@ const CASE_STUDY_ROUTES: ProjectMeta[] = [
     liveDemo: 'https://crhs-web.vercel.app/home.html',
     repository: 'https://github.com/Nykt04/CRHS_Web',
   },
+  {
+    slug: 'devtools',
+    name: 'DevTools',
+    category: 'Web Utility PWA',
+    description:
+      'DevTools (Web Utility PWA) case study by Gian Karlo C. Reguindin: Privacy-first, offline-ready browser hub for file conversion, compression, PDF tools, and UI color utilities.',
+    screenshot: '/images/devtools.webp',
+    technologies: ['Next.js', 'TypeScript', 'React', 'Tailwind CSS', 'WebAssembly', 'Serwist PWA', 'Vercel'],
+    liveDemo: 'https://devtools-indol.vercel.app/',
+    repository: 'https://github.com/Nykt04/devtools',
+  },
+  {
+    slug: 'noseknow',
+    name: 'NoseKnow',
+    category: 'Browser Pixel Game',
+    description:
+      'NoseKnow (Browser Pixel Game) case study by Gian Karlo C. Reguindin: Cozy 16-bit pixel-art perfumery guessing game with procedural textures, Daily mode, and synthesized Web Audio.',
+    screenshot: '/images/noseknow.webp',
+    technologies: ['Phaser 3', 'TypeScript', 'Vite', 'Web Audio API', 'HTML5 / CSS3', 'Vercel'],
+    liveDemo: 'https://noseknow.vercel.app/',
+    repository: 'https://github.com/Nykt04/NoseKnow',
+  },
 ];
 
 function escapeHtmlAttr(value: string) {

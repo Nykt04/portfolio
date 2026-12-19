@@ -146,7 +146,7 @@ export const portfolio = {
 console.assert(
   portfolio.skills.length >= 4 &&
     portfolio.roles.length === 4 &&
-    projects.length >= 3 &&
-    projects.slice(0, 3).every((item) => Boolean(item.caseStudyDetail)),
+    projects.length >= 5 &&
+    projects.every((item) => Boolean(item.caseStudyDetail)),
   'Portfolio data self-check failed',
 );

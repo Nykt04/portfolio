@@ -65,6 +65,11 @@ export function CaseStudyStartingDesign({
         <h3 className="font-mono text-[11px] uppercase tracking-wider text-[rgb(var(--accent))]">
           Usability Study Changes
         </h3>
+        {startingDesign.usabilityStudy.intro && (
+          <p className="mt-2 max-w-prose text-[13.5px] leading-relaxed text-[rgb(var(--g600))]">
+            {startingDesign.usabilityStudy.intro}
+          </p>
+        )}
         <div className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 sm:gap-6">
           <div className="border border-[rgb(var(--g200))] bg-[rgb(var(--surface))] p-5">
             <h4 className="font-mono text-[11.5px] font-semibold uppercase text-[rgb(var(--ink))]">
